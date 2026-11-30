@@ -18,13 +18,12 @@ jobs:
           node --input-type=module <<'JS'
           const base='https://www.samsungpop.com/sscommon/jsp/search/research/';
           const paths=[
-            ['home','https://www.samsungpop.com/'],
-            ['mobile-home','https://samsungpop.com/mbw/main/main.do?cmd=main'],
-            ['old-error',base+'research_pop.jsp?GUBUN=all&startCount=0']
+            ['default-client',base+'research_pop.jsp?GUBUN=all&startCount=0'],
+            ['english-notice','https://english.samsungpop.com/index_eng.html']
           ];
           for(const [name,url] of paths){
             try{
-              const r=await fetch(url,{headers:{'User-Agent':'ResearchArchive/1.0 (public metadata index)'},signal:AbortSignal.timeout(15000)});
+              const r=await fetch(url,{signal:AbortSignal.timeout(15000)});
               const html=await r.text();
               console.log(JSON.stringify({name,status:r.status,url:r.url,bytes:html.length,title:html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1],pdfLinks:(html.match(/\.pdf/gi)||[]).length,excerpt:html.replace(/<style[\s\S]*?<\/style>/gi,' ').replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,1200)}));
             }catch(e){console.log(JSON.stringify({name,error:e.message,cause:e.cause?.code}));}
