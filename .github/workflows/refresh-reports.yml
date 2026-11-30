@@ -8,8 +8,8 @@ on:
       - 'scripts/**'
       - 'tests/**'
   schedule:
-    # Monday 09:17 in Seoul (UTC+9). An off-hour minute reduces GitHub queue congestion.
-    - cron: '17 0 * * 1'
+    # Daily 09:17 in Seoul (UTC+9), within the Worker's 48-hour feed freshness limit.
+    - cron: '17 0 * * *'
   workflow_dispatch:
 
 permissions:
