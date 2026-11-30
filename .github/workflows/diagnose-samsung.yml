@@ -1,0 +1,35 @@
+name: Temporary Samsung feed diagnosis
+on:
+  push:
+    paths: ['.github/workflows/diagnose-samsung.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Inspect public Samsung listing responses
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          const base='https://www.samsungpop.com/sscommon/jsp/search/research/';
+          const paths=[
+            ['first',base+'research_pop.jsp?GUBUN=all&startCount=0'],
+            ['second',base+'research_pop.jsp?GUBUN=all&startCount=7'],
+            ['last',base+'research_pop.jsp?GUBUN=all&startCount=77'],
+            ['bare',base+'research_pop.jsp'],
+            ['company',base+'research.jsp?GUBUN=company'],
+            ['mobile','https://english.samsungpop.com/mbw/search/search.do?cmd=report_search']
+          ];
+          for(const [name,url] of paths){
+            try{
+              const r=await fetch(url,{headers:{'User-Agent':'ResearchArchive/1.0 (public metadata index)'},signal:AbortSignal.timeout(15000)});
+              const html=await r.text();
+              console.log(JSON.stringify({name,status:r.status,url:r.url,bytes:html.length,title:html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1],pdfLinks:(html.match(/\.pdf/gi)||[]).length,excerpt:r.ok?undefined:html.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,500)}));
+            }catch(e){console.log(JSON.stringify({name,error:e.message,cause:e.cause?.code}));}
+          }
+          JS
