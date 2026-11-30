@@ -13,6 +13,19 @@
     "id": "gh-91f3683316a57a242a3d7119"
   },
   {
+    "title": "[2027 전망] 제약/바이오 — 꿈꾸던 27년이 오려나요?",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-11-30",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344632",
+    "teaser": "꿈꾸던 27년이 오려나요?",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-b917a5d68b9123dc40397396"
+  },
+  {
     "title": "[IBKS Daily] Morning Brief(261130)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -884,71 +897,6 @@
     "id": "gh-f686efe0e124142c07aaf2db"
   },
   {
-    "title": "(박주란) 11월 원자재 조정 배경 점검: Don't fight the Fed",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112308053796K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-5fe5c36b698d8cd04aa3d704"
-  },
-  {
-    "title": "(신수한) K-Flow Anatomy Weekly: 순유출 전환에 유의; SK하이닉스 펀드 보유비중 증가",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112309390436K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "신수한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-5dfd2aeb344d603f3a25a049"
-  },
-  {
-    "title": "(신수한) Smart Moneymove Weekly: 유입 약화 속에서도 정보기술 ETF 유입 증가",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112309092875K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "신수한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c545b140787aecb5cf36b72f"
-  },
-  {
-    "title": "(전종규) 중국 증시 부양정책 시사점: 정책기조는 안정화, 하방 지지선 강화 역할",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112312212816K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-48bcb24b3c3012ffa2b30c48"
-  },
-  {
-    "title": "(전종규/정성태/박혜란) 2027년 미-중 투자전략: Balance",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112314484848K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "금종호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-79f34bcdf2e5ef6fc6c4b2e7"
-  },
-  {
     "title": "[11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다",
     "source": "유안타증권",
     "region": "한국",
@@ -1025,19 +973,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-686ea6b5aa2afff105913838"
-  },
-  {
-    "title": "2026년 11월 23일 긴급 시황: 방송 자료",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112308282065K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-3229ab9ba4d946f7d659c58a"
   },
   {
     "title": "AI Weekly:주간 AI 동향 업데이트: MRVL, ALAB, SITM, INTC",
@@ -1196,19 +1131,6 @@
     "id": "gh-e051fb37df810bc9f40d6865"
   },
   {
-    "title": "미국 증시 큰 폭 하락: 지난 1년 동안 AI의 발전이 전혀 없지는 않았을 것",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112306525689K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-845a4a0348552abdec9a0be0"
-  },
-  {
     "title": "유나이티드제약: 쌓여가는 현금, 주주 환원 확대 기대",
     "source": "유안타증권",
     "region": "한국",
@@ -1326,19 +1248,6 @@
     "id": "gh-9bafc46b27ef5318d10c30f7"
   },
   {
-    "title": "(이영진) 앤트로픽(ANT US): 상장 1일차 성적표 그리고 경영진의 발언들",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-20",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026112008513593K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-805a3cd8ce2108925f2e0aba"
-  },
-  {
     "title": "[2027년 전망포럼] 자산배분/해외크레딧: 2027년, 비용의 안개를 너머 성장의 숲을 바라보다",
     "source": "하나증권",
     "region": "한국",
@@ -1402,19 +1311,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-56ac74390db8342fb4879af6"
-  },
-  {
-    "title": "2027년 Global Asset Allocation: 추세와 오해, 그리고 주기성",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-20",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026112015281021K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-9cfb47c6b950b3819d19e05a"
   },
   {
     "title": "A game plan for market corrections | Fidelity",
@@ -1586,19 +1482,6 @@
     "id": "gh-c84d8b10e50109717081a005"
   },
   {
-    "title": "(이영진) 팔로 알토 네트웍스(PANW US): F1Q27 Review - AI를 지렛대로 성장하는 사이버 ...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-19",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111908584994K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6871525badc6b0ead6c2ae76"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261119)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -1649,32 +1532,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-d7b7d75d4780eb63efc8a64e"
-  },
-  {
-    "title": "(문준호)엔비디아(NVDA US): FY 3Q27 review - 숫자는 계속 좋다지만 시간은 걸릴 것",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-18",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111717390157K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-4bb1892df997d0bca5f7c945"
-  },
-  {
-    "title": "(최민하) 월트 디즈니 (DIS US): 콘텐츠 제국, 수익성의 날개를 달다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-18",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111709133273K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "최민하",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-952432faf00aab76cefbe639"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261118)",
@@ -1924,45 +1781,6 @@
     "id": "gh-0321d7b99e061610af2688a3"
   },
   {
-    "title": "(김동영) 어닝 서프라이즈 전략의 최근 패턴 점검: 어닝 시즌 공식: O + 0.5 * min(N, 0)",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026111614410998K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6784183c41a0a7f364aeafea"
-  },
-  {
-    "title": "(문준호)어플라이드 머티어리얼즈(AMAT US): FY 4Q26 review - 내년에 30% 이상 성장을 ...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111418223176K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e158c139d5aab23d94fed2b0"
-  },
-  {
-    "title": "(이영진) 앤스로픽 (상장 예정, ANT US): 프런티어 AI 기업의 등장",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111614483632K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-5343b8e48cbaa88791161e36"
-  },
-  {
     "title": "[11월 2주차] 경제의 판도를 움직이는 변수들: 공급 병목이 만든 가격에 보폭을 키울 필요는 없다",
     "source": "유안타증권",
     "region": "한국",
@@ -2000,32 +1818,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-682e46890c0104073aefcac2"
-  },
-  {
-    "title": "[K-Flow Anatomy Weekly]: 13주 만에 외국인 코스피 순매수 전환했으나 경계 필요",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026111616554011K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "신수한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-493b4264c4a9445ac79e7d2f"
-  },
-  {
-    "title": "[Smart Moneymove Weekly]: 북미 주식형 ETF 52주 최대 순유입 기록",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026111613100371K_02_09.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "신수한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-8f087555d39a8cb8b18eb73b"
   },
   {
     "title": "[펀드 플로우 Weekly] 중간선거 이후 저가매수세 대거 유입, 주식형 펀드 순유입 확대",
@@ -2639,58 +2431,6 @@
     "id": "gh-790d32ab0fd1782dbec7129a"
   },
   {
-    "title": "(김동영) MSCI 2026년 11월 정기 리뷰 결과",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-12",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026111208311403K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0c83c3cb43a3550f7c04a2e4"
-  },
-  {
-    "title": "(문준호)엔비디아(NVDA US): 젠슨 황 해임설 보도",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-12",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111208463133K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-40a925e29fb6f10725c95ccd"
-  },
-  {
-    "title": "(서근희) 헬스케어 짧은 처방전: 글로벌 헬스케어 3Q26 review",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-12",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111207552816K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "서근희",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c413e9e02752e1ab50b50fac"
-  },
-  {
-    "title": "(홍진현) 비트고 홀딩스 (BTGO US): 3Q Review: 한국 VASP 등록 수리",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-12",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111212411450K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "홍진현",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7bb82657681cd4358e9924bc"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261112)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -2767,45 +2507,6 @@
     "ticker": "",
     "topic": "산업분석",
     "id": "gh-b6688e263446f60eef516351"
-  },
-  {
-    "title": "(박준규) 파이어플라이 에어로스페이스 (FLY US): 발사 성공을 위해 묵묵히 준비 중",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-11",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111108015888K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e511b581c65167d04ebcd18e"
-  },
-  {
-    "title": "(오동환) 넥슨 재팬 (3659 JP): 특별 배당 이후 남은 과제",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-11",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111018053556K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "오동환",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e3da7aa30ab574376034f481"
-  },
-  {
-    "title": "(임은영) 테슬라(TSLA US): 컨콜 Take-Aways: 합병보다는 유럽 FSD 승인에 주목",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-11",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111016465533K_02_06.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "임은영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-888fb688bab75cc38e9c63cd"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261111)",
@@ -2912,58 +2613,6 @@
     "id": "gh-9a619ea4e634deb81488e18c"
   },
   {
-    "title": "(권범석) K-증시 투자 전략 노트: Vol. 10: 반등이 나온다면...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-10",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026111015100035K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "권범석",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-3c23df8a1f4e3794aa9d47d1"
-  },
-  {
-    "title": "(박준규) AST 스페이스모바일 (ASTS US): 서비스 개시 시점 또다시 지연, 추가 현금 소진도 부담",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-10",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111013561347K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-26566d207f67aa0804858dae"
-  },
-  {
-    "title": "(박준규) 로켓 랩 (RKLB US): All eyes on Neutron",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-10",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111009071778K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-35112db291f11cd0b5500182"
-  },
-  {
-    "title": "(이영진) 앤스로픽 (Anthropic, 미국 비상장): Claude Fable 5.2와 Mythos 5.2...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-10",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026111009355513K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-140f5afda1e757d1f4f75d6a"
-  },
-  {
     "title": "[2027년 자산배분 전략] 2027년, 비용의 안개를 너머 성장의 숲을 바라보다",
     "source": "하나증권",
     "region": "한국",
@@ -3066,32 +2715,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-81310f789a1b2e7838f3ac5b"
-  },
-  {
-    "title": "(박주란) Commodities Weekly: 美 중간선거 이후 원자재, Momentum Unwind",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-09",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110913013173K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-268521852073a7d3cddeda54"
-  },
-  {
-    "title": "(전종규) 중국 증시 반등, 바닥신호인가?: 적시적인 증시부양, 완만한 회복 사이클 기대",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-09",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110907220254K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d5a0a906d6b2f2d4aa3d5293"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261109)",
@@ -3471,19 +3094,6 @@
     "id": "gh-e2361bd4e3e6e808aa9b2e71"
   },
   {
-    "title": "[2026년 11월 6일 긴급시황]: 긴급시황 방송 자료",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-06",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110608491007K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e19d418e62a35be38cb12a25"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261106)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -3653,71 +3263,6 @@
     "id": "gh-5b6d695c4898daa037302573"
   },
   {
-    "title": "(문준호)퀄컴(QCOM US): FY 4Q26 review - 아직 남아있는 모바일 약정 기간",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110415530640K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ab1a08ad58c83bba98391c18"
-  },
-  {
-    "title": "(박혜란) 美 중간선거 결과와 정책 방향 점검: Blue wave, 예측 그 이상의 결과",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110500141663K_02_06.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박혜란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ec9e786406dbc41f897d4afd"
-  },
-  {
-    "title": "(양일우/박혜란) 데이터센터 투자 지연에 대한 우려: 단기적 주가 영향에 그칠 가능성이 높음",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110510415373K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d2f5180a28f51fd0bc9a0cd9"
-  },
-  {
-    "title": "(유승민) 코히런트 (COHR US): 중장기 성장 경로에 이상 무",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110508155180K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0086b4dc2c69e015bfb2d48a"
-  },
-  {
-    "title": "(홍진현) 써클 인터넷 그룹 (CRCL US): 3Q review: 다시 눈여겨볼 만하다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110512155609K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "홍진현",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-4ed062884fe44a200c00f954"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261105)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -3861,45 +3406,6 @@
     "id": "gh-df4ccc0d402fe4ec3f2f0b07"
   },
   {
-    "title": "(김동영) KRICS와 GICS 업종분류의 비교",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-04",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110415532152K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7dd4e52930956cfb6ca3082f"
-  },
-  {
-    "title": "(문준호)AMD(AMD US): 3Q26 review - PC 없이도 숫자 잘 나옵니다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-04",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110310213453K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a31c40a41008d682e2cc993a"
-  },
-  {
-    "title": "(유승민) 아리스타 네트웍스 (ANET US): 성장 가시성 강화",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-04",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110409050239K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-fa79875defece2fbe64f35cd"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261104)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -4017,84 +3523,6 @@
     "id": "gh-8dda41b96d20b1b56ac40770"
   },
   {
-    "title": "(이영진) 앤스로픽 (Anthropic, 미국 비상장): S-1 수정본 공개. 3Q26 실적 트렌드 확인",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110315574187K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6bbfdb6f3bf5368489ad2fc0"
-  },
-  {
-    "title": "(이영진) 팔란티어 테크놀로지스 (PLTR US): 3Q26 Review - 또다시 신기록. 하지만 아쉬운 ...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110309531370K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e0f91a0f703a18a9fd13a21a"
-  },
-  {
-    "title": "(이종욱) 애플(AAPL US): FY4Q26 실적 리뷰: AI 전환의 분기점",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110213361021K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이종욱",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c88c20ae795d86b827aa9ff5"
-  },
-  {
-    "title": "(임은영) BYD(01211 HK, 002594 SZ): 3Q26 Review: 유럽전기차 M/S 2위를 기...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026103009331327K_02_07.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "임은영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-658326a5a56bc10e70b8ac80"
-  },
-  {
-    "title": "(정동희) 글로벌 의료기기 3Q26 Review: Part 1: 매출 가이던스 하향 늘었으나 마진 개선이 E...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102814262820K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "정동희",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-2debde214cabb7d56cc5d22b"
-  },
-  {
-    "title": "(정동희) 글로벌 의료미용/화장품 3Q26 Review: Part 1: 더마/프리미엄 중심 성장 및 K뷰티 ...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102814552743K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "정동희",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d9fefb8077379891e3d0bfe9"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261103)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -4132,71 +3560,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-706814c041b807af9ce8596a"
-  },
-  {
-    "title": "(권범석) '저PBR기업' 리스트 공개: 해당 기업들의 '기업가치 제고' 가능성 확대",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110214561593K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "권범석",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-46790f3442e1c590d49c0d7d"
-  },
-  {
-    "title": "(박주란) Commodities Weekly: 금, 기술주와 동반 조정. 유럽 천연가스 급등",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110212160993K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-f134f1b756ef4b5711c8930e"
-  },
-  {
-    "title": "(양일우) 한국 증시 전망과 전략: '26년 11월: 미국 중간 선거 불확실성 해소",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026110215173071K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-964f07c9cf30082931af9bbd"
-  },
-  {
-    "title": "(이경자)아레스 캐피탈(ARCC US): 3Q review: 아레스 캐피탈 실적으로 본 BDC 시장 동향",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110208121279K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이경자",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a8bee2a70c1ac601d35edda0"
-  },
-  {
-    "title": "(홍진현) 스트래티지 (MSTR US): 3Q review: 새로운 승부수, 디지털 크레딧",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-11-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026110207262774K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "홍진현",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-cb45c773d070d00f79bc9e1f"
   },
   {
     "title": "[2027년 경제전망] 자유 없는 호황",
@@ -4706,136 +4069,6 @@
     "id": "gh-6bc5ccdf9860154ad233355b"
   },
   {
-    "title": "(김동영) 퀀트 모델 추천 종목 - 2026년 11월: 이익 모멘텀 전략 개선",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "퀀트 리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026103015593323K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e7ca2c2c6285b7dece2a8498"
-  },
-  {
-    "title": "(김중한) 아마존 (AMZN US): 3Q26 Review - 고성장 vs 부족한 현금",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026103009273132K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김중한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-461071c1495b8a8cdd9a32ba"
-  },
-  {
-    "title": "(문준호)인텔(INTC US): 3Q26 review - 서버가 좋지만, 서버만 좋은 것도 문제",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102812453118K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-673fb7fe1d76c3828324e28d"
-  },
-  {
-    "title": "(박준규) L3 해리스 테크놀러지스 (LHX US): 방공 미사일 수주 확보, 실제 FCF 전환 여부가 관건",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026103009203298K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1c09c761e36827c060e0d1a7"
-  },
-  {
-    "title": "(유승민) 버티브 홀딩스 (VRT US): 믿고 보는 경쟁력",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102917040942K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-de713d2fcca26b23e601f930"
-  },
-  {
-    "title": "(이경자)넥스트에라 에너지(NEE US): 3Q review: 37GW의 백로그에도 정책 후폭풍",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026103008461501K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이경자",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c8220e569cccb0858ae6ab07"
-  },
-  {
-    "title": "(이혜인) 아디다스 (ADS DE): 3Q26 review: 사상 최대 실적, 남은 과제는 신발",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026103010081746K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이혜인",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-b0f65bcc0e3b6e8728a0c16f"
-  },
-  {
-    "title": "(전종규/금종호) 11월 중국 투자 전략: 차이나 디스카운트, 선택과 집중",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026103010265629K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-5fa90b05289e4177d5bd7719"
-  },
-  {
-    "title": "(한영수) 캐터필러 (CAT US): 건설기계업황과 관련한 지표들은 모두 양호",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026103009430701K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "한영수",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6dd755473a6d741ea7e75af2"
-  },
-  {
-    "title": "(홍진현) 코인베이스 글로벌 (COIN US): 3Q review: 변화는 보이는데 실적은 아직",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026103012522685K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "홍진현",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-5867ebf2c09fa631f52d64ec"
-  },
-  {
     "title": "[2027년 미중 주식시장 전망과 전략] Extremes Meet, 극과 극은 통한다",
     "source": "유안타증권",
     "region": "한국",
@@ -5083,97 +4316,6 @@
     "id": "gh-98c40841b7711526392c3c67"
   },
   {
-    "title": "(김중한) 알파벳 (GOOGL US): 3Q26 Review - 빛바랜 클라우드 고성장",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102910174801K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김중한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-38799cb8c6658ab801e5fb89"
-  },
-  {
-    "title": "(유승민) 셀레스티카 (CLS US): 근거 있는 자신감",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102716202941K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-85f15530315ac663ef2a9ef1"
-  },
-  {
-    "title": "(유승민) 코닝 (GLW US): 견고한 성장 지속, 이제는 타이밍의 문제",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102716255144K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-deb9cf098305ec888f86fc4a"
-  },
-  {
-    "title": "(이경자)웰타워(WELL US): 3Q review: 시니어 주택 호조로 배당 15% 인상",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102908430886K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이경자",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-518e6c15dd592d835061d5bc"
-  },
-  {
-    "title": "(이경자)이퀴닉스(EQIX US): 3Q review: 수주 레벨이 달라졌다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102912483382K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이경자",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d345bc67cf02507ed0e5d1b7"
-  },
-  {
-    "title": "(이영진) 마이크로소프트 (MSFT US): F1Q27 Review - AI 인프라 효율성이 이끈 성장과 수...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102908261840K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-8ea9181624b3629336482c6b"
-  },
-  {
-    "title": "(이영진) 오라클 (ORCL US): Oracle Investor Day 2026 : 가치 창출 가속화",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102914082755K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-8cc7451372d73ac3c9d4c710"
-  },
-  {
     "title": "[2027년 ETF 투자전략] Cooling Down",
     "source": "유안타증권",
     "region": "한국",
@@ -5356,45 +4498,6 @@
     "id": "gh-c9d1200a4d8b8fb10818e577"
   },
   {
-    "title": "(박준규) 보잉 (BA US): 증산 타임라인 후퇴, 가이던스 신뢰 회복이 관건",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-28",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102809085045K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-3a28b553de1bcf05712dad0b"
-  },
-  {
-    "title": "(유승민) 씨게이트 (STX US): 실적 서프라이즈를 넘어, 주주 환원으로",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-28",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102716284839K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-79c963f5b5e56091f64eb185"
-  },
-  {
-    "title": "(홍진현) 로빈후드 (HOOD US): 3Q review: 멈추지 않는 성장세",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-28",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102813101708K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "홍진현",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7ff909d973b14afc14ca111d"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261028)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -5525,45 +4628,6 @@
     "id": "gh-19eacb3ee4b7c300b811595d"
   },
   {
-    "title": "(김동영) MSCI 2026년 11월 리뷰 전망: 삼성전자, SK하이닉스 자사주 매입의 지수 영향은 크지 않...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026102710524782K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-855f1193c75f656db5219e2d"
-  },
-  {
-    "title": "(유승민) 美 중간선거 스냅샷 D-7: 선거 패배해도 트럼프 정책 기조 유지 예상",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026102706503194K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-940dc1d8129c2d4ab5e4672a"
-  },
-  {
-    "title": "(이영진) 앤스로픽 (Anthropic, 미국 비상장): 마침내 공개된 S-1 서류 파헤치기",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102714362457K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6ec62d6c4e317f0f93c710e7"
-  },
-  {
     "title": "[AI Money Map 05] AI 대장주의 탄생: 앤트로픽 나스닥 상장 증권...",
     "source": "IBK투자증권",
     "region": "한국",
@@ -5640,32 +4704,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-5cb6651c27e0e9c0f2417c5e"
-  },
-  {
-    "title": "(박주란) Commodities Weekly: 이스라엘 총선과 10월 FOMC, 이후 시장은 어디로",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-26",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026102610313822K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-94ad711f74b08a486e49bbb0"
-  },
-  {
-    "title": "(이경자)블랙스톤(BX US): 3Q review: 블랙스톤 실적으로 보는 대체투자 시장 동향",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-26",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102609212989K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이경자",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-bff4e717c90786eca56f552b"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261026)",
@@ -5954,84 +4992,6 @@
     "id": "gh-69e58f14baa1388fa8d336d0"
   },
   {
-    "title": "(박준규) 록히드 마틴 (LMT US): Not enough missiles, make more missil...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102308110407K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e3989c2679d7e6714e3ce2ca"
-  },
-  {
-    "title": "(유승민) 다시 관념과의 대결을 할 때: 최근 주식시장 급락에 대한 생각",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026102310555448K_02_08.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7f71702844d8ee5ffe64b9c2"
-  },
-  {
-    "title": "(유승민) 블룸 에너지 (BE US): 눈높이를 재차 올리다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102215251226K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-71defeecd0a66d7bdf341c59"
-  },
-  {
-    "title": "(유승민) 웨스턴 디지털 (WDC US): 가격 상승 가속 구간",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102215205917K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-691a6a727f8eadb5441ee5c4"
-  },
-  {
-    "title": "(이영진) 글로벌 AI: 앤스로픽 IPO를 앞두고 차가워진 시장",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102308224912K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0e0b723cd7658ae3b029dcfa"
-  },
-  {
-    "title": "(최민하) 스포티파이 (SPOT US): 확장의 선율, 이익의 화음",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102312245586K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "최민하",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ce5e8c045aea8ce9743119a6"
-  },
-  {
     "title": "[AI Money Map 04] 미국 중간선거에 따른 데이터센터 산업 변화 시...",
     "source": "IBK투자증권",
     "region": "한국",
@@ -6147,19 +5107,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-f993ef8a8549c1d37a60ac91"
-  },
-  {
-    "title": "2026년 11월 Global Equity Insight: 노이즈 vs. 데이터",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026102309354349K_02_08.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1e4d21056d664932d97a1a6b"
   },
   {
     "title": "Can Bonds Still Do Their Job?",
@@ -6331,84 +5278,6 @@
     "id": "gh-7190023c27a1205ce76fb2d0"
   },
   {
-    "title": "(김중한) 메타 (META US): 3Q26 Review - 거대한 구조적 변화의 시작점",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-22",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102209550548K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김중한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7658e3ac0aa5f50fea1da9fb"
-  },
-  {
-    "title": "(문준호)램 리서치(LRCX US): FY 1Q27 review - ASML처럼 병목이 아쉬울 따름이에요",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-22",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102116563819K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e4fe89d800d21ddcc7a841c4"
-  },
-  {
-    "title": "(박준규) RTX (RTX US): 일회성 제외에도 견조한 마진 개선",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-22",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102208042381K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-af09fcce513f8e935897b05c"
-  },
-  {
-    "title": "(유승민) 美 중간선거 스냅샷 D-12: 상원 다수당 확보 경쟁",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-22",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026102207023364K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-21c1209a3f0b74168fd478ce"
-  },
-  {
-    "title": "(임은영) 테슬라(TSLA US): 3Q26 Review: 현금 머신을 타고 로봇을 향해 간다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-22",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102117023620K_02_07.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "임은영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-9fdb4f648a8af7d1622990df"
-  },
-  {
-    "title": "(장정훈) CATL (300750 SZ, 03750 HK): 3Q26 Review: 예기치 못한 감산과 GP...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-22",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102117171399K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "장정훈",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c63ea7c56f9d44014c856644"
-  },
-  {
     "title": "[Europe Tracker] 유럽 자동차 9월: BEV YoY +72.9%, YTD 점유율 2...",
     "source": "IBK투자증권",
     "region": "한국",
@@ -6550,71 +5419,6 @@
     "ticker": "",
     "topic": "기업분석",
     "id": "gh-6dbd30a28e2f4722cb0d5ed1"
-  },
-  {
-    "title": "(박준규) 노스롭 그루만 (NOC US): 마진 개선 추세 전환 - 연속성 확인이 관건",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102114092801K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-b88a71d93ea3d5c4e69f5eb6"
-  },
-  {
-    "title": "(박준규) 스페이스X (SPCX US): 스타십과 실적 모두 궤도에 진입",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102108154484K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0d75b92503f99348ad6f0031"
-  },
-  {
-    "title": "(전종규) 중국 부동산 바닥은 어디인가?: 내년 상반기, 성장 엔진은 교체",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026102107153468K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-13e6a7d221b076d17b0ab762"
-  },
-  {
-    "title": "(최민하) 넷플릭스 (NFLX US): 성장의 물음표를 지울 시간",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026101916273689K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "최민하",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7f87388d5a4a8b1d8e447c4f"
-  },
-  {
-    "title": "(홍진현) 에버노스 홀딩스 (XRPN US): XRP DAT(디지털자산 재무전략) 기업 등장",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026102109013647K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "홍진현",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-34eb767c49bdd57438412343"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261021)",
@@ -6942,45 +5746,6 @@
     "id": "gh-83417748d5b2258a16ccad43"
   },
   {
-    "title": "(양일우) Earnings Tracker: 미국 중간선거 직후 매크로 변수가 분수령이 될 전망",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-19",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026101913154967K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-05c02df6e4adbe2138ffbcbb"
-  },
-  {
-    "title": "(유승민) 무역 전쟁에서 자본 전쟁으로?: 2027년 지경학 변수",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-19",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026101907263933K_02_06.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e6965c3e25a7d35a11a42442"
-  },
-  {
-    "title": "(유승민) 무역 전쟁에서 자본 전쟁으로?: 2027년 지경학 변수",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-19",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026101907263933K_02_09.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-f1e50cd3d0da399b013bcf7c"
-  },
-  {
     "title": "[Conviction Call] Panic과 Survival: 최악을 알면 최선이 보인다",
     "source": "유안타증권",
     "region": "한국",
@@ -7265,32 +6030,6 @@
     "ticker": "",
     "topic": "기업분석",
     "id": "gh-aa9b97d3cc69692b702487fa"
-  },
-  {
-    "title": "(문준호)TSMC(2330 TW / TSM US): 3Q26 review - AI 수요가 fab 하나를 또 ...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026101515402549K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7510ec356831e9c2ce59d003"
-  },
-  {
-    "title": "(이경자)프로로지스(PLD US): 3Q review: 시장은 좋아지는데 금리가 아쉽다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026101612490011K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이경자",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ea4033cfff6d04c5e0b9dcfe"
   },
   {
     "title": "[2차전지] 난세에 나타난 전극공정의 두 영웅",
@@ -7644,32 +6383,6 @@
     "id": "gh-ee5216709b12eae45a15fb9c"
   },
   {
-    "title": "(문준호)ASML(ASML NL / ASML US): 3Q26 review - 역설적으로 이익 upside ...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-15",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026101215285841K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d0f55d49dfe51cf21980a0fa"
-  },
-  {
-    "title": "(유승민) 美 중간선거 스냅샷 D-19: 상원 다수당 경쟁 치열",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-15",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026101514543329K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c57322f347742839bcc128e2"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261015)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -7772,19 +6485,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-1aff71ce048dfd70338b51ed"
-  },
-  {
-    "title": "(김동영) 과거에서 찾는 교훈: DD(Draw Down) 지표와 미래 수익률",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-14",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026101415275354K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-baa10a4734dd30d79903fa30"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261014)",
@@ -7982,32 +6682,6 @@
     "id": "gh-a640458101dca709ff6080e4"
   },
   {
-    "title": "(김중한/이영진) 글로벌 AI: Watermelon Sugar High, Muse Wonder의 놀라운 성능",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-13",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026101313405354K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김중한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7ebf7cee1fffbef93666392a"
-  },
-  {
-    "title": "(양일우) 시장 우려가 과도할 가능성: 반도체 가격 하락이 아닌 수요의 가격 탄력성에 주목",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-13",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026101315033056K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a2740dbc2b2d47f9567b7863"
-  },
-  {
     "title": "[2027년 주식시장 전망과 전략] 그라운드 제로 (Ground Zero)",
     "source": "유안타증권",
     "region": "한국",
@@ -8084,19 +6758,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-492bce616191cef48db1514d"
-  },
-  {
-    "title": "(박주란) Commodities Weekly: 에너지 가격 하락을 위한 총력전과 국경절 이후 구리 수입",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-12",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026101213371182K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-88af6a54b4c3d9270bb10038"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261012)",
@@ -8450,32 +7111,6 @@
     "id": "gh-aef6e9a6a796a66f21c22835"
   },
   {
-    "title": "(유승민) 美 중간선거 스냅샷 D-26: 우편투표 시작, 민주당 우위 지속",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-08",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026100807254184K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-9b7936c7a9d8556945def58d"
-  },
-  {
-    "title": "(전종규) 국경절 시사점과 투자전략: Time to boost, 알파 포트폴리오로 대응",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-08",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026100812101401K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-2d03858a180110068a0d5af2"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261008)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -8799,19 +7434,6 @@
     "ticker": "",
     "topic": "기업분석",
     "id": "gh-b2dceb6b4b279e35b7d3a30a"
-  },
-  {
-    "title": "(임은영) 테슬라: 3Q26 Preview: 벌여 놓은 일은 많은데",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-07",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026100710365582K_02_06.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "임은영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-79c4612f531d07b23799fda1"
   },
   {
     "id": "hana-ai-rates-20261007",
@@ -9321,19 +7943,6 @@
     "id": "gh-4925bde78e10f5778806f5f7"
   },
   {
-    "title": "(유승민) 美 중간선거 스냅샷 D-33: 트럼프, 상원 접전지 수성에 전력",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-10-01",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026100108014963K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a8e6ff9234552ce51cd20dcd"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(261001)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -9438,71 +8047,6 @@
     "id": "gh-7e8d27cb1a08cbb0f6645677"
   },
   {
-    "title": "(김동영) 퀀트 모델 추천 종목 - 2026년 10월",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "퀀트 리서치",
-    "publishedAt": "2026-09-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026093015384403K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-01862820d2e04468191ae8d7"
-  },
-  {
-    "title": "(양일우) 한국 증시 전망과 전략: '26년 10월: 분산 투자로 인한 이익이 클 수 있는 시기",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026093014333199K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-cfe02b309da96676745ae135"
-  },
-  {
-    "title": "(이영진) 앤스로픽 (Anthropic, 미국 비상장): IPO 투자설명서 보도. 초고속 성장 속 인프라 지...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026093014271604K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-cd659324a2e8e76f07ae0312"
-  },
-  {
-    "title": "(이영진) 오픈AI (OpenAI, 미국 비상장): DevDay 2026 Takeaways: 소문이 너무 난...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026093009441311K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-430a31b5e87d1ed28600c4cc"
-  },
-  {
-    "title": "(전종규/금종호) 4분기 중국 투자 전략: 투자의견 하향 조정, 알파 플레이로 대응",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-30",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026093015122037K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-bc1e15de6ed95ef80965b76e"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(260930)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -9581,19 +8125,6 @@
     "id": "gh-6e951b82abbddd6d001322c2"
   },
   {
-    "title": "(이영진) 앤스로픽 (Anthropic, 미국 비상장): Claude Sonnet 5.5. 아모데이의 강력한...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-29",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026092910134535K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-5b2acfd2815537743bcfa349"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(260929)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -9657,32 +8188,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-6f0189a34f7a674de6dac57a"
-  },
-  {
-    "title": "(박주란) Commodities Weekly: 미국 디젤 수출 제한 검토와 중국의 구리 비축",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-28",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026092811080146K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0aad790024f746d9a65e9922"
-  },
-  {
-    "title": "(수정)(전종규/박혜란) 9.24 미-중 정상회담 시사점: 무역갈등 완화, 기술패권 전쟁 심화 전망",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-28",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026092214413162K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-9d6ceb7ebb0fa0a715ae5a46"
   },
   {
     "title": "[Conviction Call] 10월 주식시장 전망과 전략: 평균회귀(Mean Reverting)",
@@ -9906,45 +8411,6 @@
     "id": "gh-33c990eb5f392604981fc276"
   },
   {
-    "title": "(유승민) 美 중간선거 스냅샷 D-41: 민주당, 양원과 주지사 선거에서 모두 우위",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026092309181164K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d53ccd45be255ad71ec0d589"
-  },
-  {
-    "title": "(이영진) 글로벌 AI: Opus 5.5와 6 Sol & Luna. 높아지는 성능과 낮아지는 비용",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026092309232526K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-fd50094bafca09913e533c64"
-  },
-  {
-    "title": "(이창희) Now Japan 시리즈: 10월, 新 TOPIX 시대 개막",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-23",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026092310170033K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이창희",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-77b2bae601598e24e9dc55a8"
-  },
-  {
     "title": "[AI Money Map 01] Figure AI의 신형 로봇, 사전학습 없이 가정 업...",
     "source": "IBK투자증권",
     "region": "한국",
@@ -10101,19 +8567,6 @@
     "id": "gh-9d2bc611ec68e298885a84b9"
   },
   {
-    "title": "2026년 4분기 Global Asset Allocation: 3M Regime에 적응하기",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-22",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026092216012187K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-40028173a928933673f9164e"
-  },
-  {
     "title": "5-year Expected Returns: The Great Rewiring | Robeco Global",
     "source": "Robeco",
     "region": "퀀트",
@@ -10164,32 +8617,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-7a248b58e495411483a7f1d6"
-  },
-  {
-    "title": "(김동영) 업종 및 종목의 금리 민감도",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026092110055106K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-79238c39ee4cd4d528a3252f"
-  },
-  {
-    "title": "(양일우) Earnings Tracker: 한국은 단기 이익 모멘텀보다 밸류에이션 확장 요인에 주목",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026092115220122K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d8fb8a5f5c3227be2980ec19"
   },
   {
     "title": "[IBKS Daily] Morning Brief(260921)",
@@ -10255,19 +8682,6 @@
     "ticker": "",
     "topic": "Tax Aware",
     "id": "gh-865b212419efa8a70d6b9373"
-  },
-  {
-    "title": "(권범석) K-증시 투자 전략 노트: Vol. 9: 미 10년물 금리 5%의 증시 함의",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-18",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026091807434334K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "권범석",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c31b4b228dc0d33c0829c3d7"
   },
   {
     "title": "[2차전지] 엘앤에프 Investor Day 2026 후기",
@@ -10374,45 +8788,6 @@
     "id": "gh-013128e8781e1890729ba950"
   },
   {
-    "title": "(박혜란) 美 금리 인상과 주식시장 영향: 금리 인상도 막을 수 없는 AI 투자",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-17",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026091609583238K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박혜란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d787f1e6a3a3be34a9ed28ab"
-  },
-  {
-    "title": "(양일우) FOMC 반영한 KOSPI 전망 수정: 4분기 KOSPI 상단 8,400pt로 하향 조정",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-17",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026091717254006K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a9beb6501332a4fe865f3914"
-  },
-  {
-    "title": "(유승민) 美 중간선거 스냅샷 D-47: 업적이 필요한 트럼프",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-17",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026091706402236K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-3575511e10b7b540cbcd139a"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(260917)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -10476,19 +8851,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-632a2799d9738435fb9c08ab"
-  },
-  {
-    "title": "(박주란) Commodity Issues: 사우디 쇼크, 9월 국제 유가 급등 배경 점검",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-16",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026091614184308K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-9877d6c46cd50bcce78ce3b4"
   },
   {
     "title": "[IBKS Daily] Morning Brief(260916)",
@@ -10569,19 +8931,6 @@
     "id": "gh-7078adb24f5e1f1db7cfab0c"
   },
   {
-    "title": "(김동영) MSCI 주간 레이더 - 9월 14일 종가 기준: 편출입 종목의 최근 주가 패턴",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-15",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026091509322050K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c5a4b3e35dbdfa845ee3964b"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(260915)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -10658,19 +9007,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-4e6e5ffab3a1e8f34212b1bc"
-  },
-  {
-    "title": "(김중한/이영진) 글로벌 AI: AI 속도 조절론, 위기일까 기회일까?",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-14",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026091416093014K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김중한",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0a443433f12214ab3f526b83"
   },
   {
     "title": "[25bp 인상으로 기운 9월 FOMC] 8월 CPI 검증과 9월 FOMC 이후의 정책 경로",
@@ -10777,19 +9113,6 @@
     "id": "gh-4272d397b0114738d760b816"
   },
   {
-    "title": "(이영진) 오라클 (ORCL US): F1Q27 Review - 가속화",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-11",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026091109361187K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6905349f08a126ecc3dcfda7"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(260911)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -10855,19 +9178,6 @@
     "id": "gh-fceae239c14de3ed94194d7c"
   },
   {
-    "title": "(유승민) 美 중간선거 스냅샷 D-54: 높아진 Blue wave 가능성, 공화당 전당대회로 반전 모색",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-10",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026091007424495K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c1f4a4b8fa1de6fe5a408dd2"
-  },
-  {
     "title": "[IBKS Daily] Morning Brief(260910)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -10931,32 +9241,6 @@
     "ticker": "",
     "topic": "Machine Learning",
     "id": "gh-aa40fdcc0448320caa291ec5"
-  },
-  {
-    "title": "(박혜란/권범석) 2026년 美중간선거와 주식시장 시사점: 높아지는 Blue Wave 가능성",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-09",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090908561200K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박혜란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-07064f1708c46b547f79ba63"
-  },
-  {
-    "title": "(전종규) 차이나 전기차 투자 전략: 모빌리티 패권 전쟁, 승자는 누구인가?",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-09",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090907131777K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c43946dcf3baf9eeb34f67fc"
   },
   {
     "title": "[IBKS Daily] Morning Brief(260909)",
@@ -11102,32 +9386,6 @@
     "topic": "Tax Aware"
   },
   {
-    "title": "(박주란) Commodities Weekly: 슈퍼 위크 진입, 천연가스 상승",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-07",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090714530956K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ab03db8aa5d57cf52e7bc3e5"
-  },
-  {
-    "title": "(이영진) 글로벌 AI: 오픈AI의 GPT-6 Astra는 왜 변곡점일까?",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-07",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090715394250K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c204f515a8b3348135d9eb59"
-  },
-  {
     "title": "금리 인상 조건은 없었다: 8월 고용보고서 검증과 통화정책의 실질 변수",
     "source": "유안타증권",
     "region": "한국",
@@ -11139,58 +9397,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-b5546e7fcbc976a9cb318439"
-  },
-  {
-    "title": "(김동영) 업종 및 종목의 환율 민감도",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-04",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090414334561K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-fc165ced6476781fd09d22cd"
-  },
-  {
-    "title": "(박준규) 플래닛 랩스 (PL US): 장기 성장 가시성 확보가 관건",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-04",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090410244569K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-f580fb57e6601a487c0f061d"
-  },
-  {
-    "title": "(이영진) 마이크로소프트(MSFT US): FY27 사업 부문 재편, Azure 매출 투명성 확대.",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-04",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090408124248K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-589c06f7db64251f2b3a0a49"
-  },
-  {
-    "title": "(이영진) 오픈AI(OpenAI, 미국 비상장): GPT-6 Astra - AGI 시대에 오신 걸 환영합니다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-04",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090413065834K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-2020d959e76c6cbb419d2846"
   },
   {
     "title": "A New Market to Fight AI Agentic Crime | Morgan Stanley",
@@ -11206,58 +9412,6 @@
     "id": "gh-602a66a617a7b34ed6235bbc"
   },
   {
-    "title": "(문준호)브로드컴(AVGO US): FY 3Q26 review - 저희 AI 매출도 매년 2배씩 늘 거예요",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090214344093K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d9e96e77026c9fd4c313ff1a"
-  },
-  {
-    "title": "(박주란) 9월 원자재 시장 전망: Commodity Bull market 점검",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090310032464K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e3ea7728845ed90cd63eb5b8"
-  },
-  {
-    "title": "(유승민) 美 중간선거 스냅샷 D-59: 상원도 위협 받는 공화당",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090307404832K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-62cd599772af0139f8567cb8"
-  },
-  {
-    "title": "(이영진) 스노우플레이크(SNOW US): F2Q27 Review - AI가 돌리는 코어 성장의 플라이휠",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-03",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090309105745K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-96e97d5a542fc18cc684c9d6"
-  },
-  {
     "title": "[자산배분의 창(窓)] 가계 연체율은 높은데, 미국 소비는 왜 견조할까",
     "source": "하나증권",
     "region": "한국",
@@ -11269,45 +9423,6 @@
     "topic": "글로벌 자산전략",
     "id": "gh-a170b6107afb2d2ac1a1ee2d",
     "ticker": ""
-  },
-  {
-    "title": "(박혜란) 美 증시의 금리 민감도는 정점에 근접: 이익 성장이 있는 곳에 여전히 답이 있다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090209154537K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박혜란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-2c05c36366289634aba34ca5"
-  },
-  {
-    "title": "(이영진) 앤스로픽(Anthropic, 미국 비상장): Fable 5.1과 Mythos 5.1 - Astra...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090212470409K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d3e4eaf3fdbd6120baaadf02"
-  },
-  {
-    "title": "(이영진) 팔로 알토 네트웍스 (PANW US): F4Q26 Review-Mythos에 이어 오픈 모델 확산...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-02",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026090209234107K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-45e739dc76d9f0858a86470f"
   },
   {
     "title": "[Macro Flash] 한국 8월 수출 점검",
@@ -11334,19 +9449,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-5423bc4c867278bf46f932d7"
-  },
-  {
-    "title": "(수정)'26 차이나 테크 방문기: 로보틱스, 북경 WRC 탐방기",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-09-01",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026090112245260K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c4e3c9a9f9cdcf1fbfea358e"
   },
   {
     "title": "AI가 채우는 만기: 장기물 수급 구조의 변화와 거시경제적 함의",
@@ -11388,45 +9490,6 @@
     "id": "gh-3d377529de312cb3e6499664"
   },
   {
-    "title": "(양일우/박주란) 한국 증시 전망과 전략: '26년 9월: 펀더멘털 이상으로 중요해질 수급",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-31",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026083116512935K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c0b5aac446d4c53f55395633"
-  },
-  {
-    "title": "(임은영) BYD (01211 HK, 002594 SZ): 2Q26 Review: 수출이 견인하는 실적",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-31",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026082816575814K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "임은영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-026e9482d41c26042159569d"
-  },
-  {
-    "title": "(전종규/금종호) 9월 중국 투자 전략: 시장 위험의 하락",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-31",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026083109533819K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0d3c2a6f47ec339180689255"
-  },
-  {
     "title": "[Macro Flash] PCE/GDP/잭슨홀/SOFR 이슈 점검",
     "source": "유안타증권",
     "region": "한국",
@@ -11438,32 +9501,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-57ee9d95430342719792d272"
-  },
-  {
-    "title": "글로벌 의료미용 화장품 2Q26 Review: Part 2: 글로벌 뷰티 업종 성장의 블루칩으로 거듭나는 중...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-31",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026083110170796K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "정동희",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-598ea29942474c6934020cc3"
-  },
-  {
-    "title": "(김동영) 퀀트 모델 추천 종목 - 2026년 9월",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "퀀트 리서치",
-    "publishedAt": "2026-08-28",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082815370595K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ac4c039fe67befd14db69e87"
   },
   {
     "title": "Gold Is Forecast to Climb as Central Banks Buy the Precious Metal",
@@ -11490,71 +9527,6 @@
     "ticker": "",
     "topic": "Tax Aware",
     "id": "gh-8d1a528a6dfc14a709b4baec"
-  },
-  {
-    "title": "(권범석) K-증시 투자 전략 노트: Vol. 8: 증시 자금 지표로 살펴본 개인 매수 심리",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082710480989K_02_06.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "권범석",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-b1920dd8cad2d6f714e9f593"
-  },
-  {
-    "title": "(문준호)엔비디아(NVDA US): FY 2Q27 review - 무엇을 상상하든 그 이상",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026082614411075K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0c3d9678a069d6c60c99a4b1"
-  },
-  {
-    "title": "(유승민) 美 중간선거 스냅샷 D-68: 상원 혼전, 하원 민주당 유리",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082707260195K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-b10f58764900c7712d23a270"
-  },
-  {
-    "title": "(이영진) 세일즈포스(CRM US): F2Q27 Review - 지능의 풍요 속 변화하는 내러티브",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026082710434579K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1d79fecc0d39877a33f646db"
-  },
-  {
-    "title": "(이영진) 크라우드 스트라이크(CRWD US): F2Q27 Review - AI 보안 수요의 변곡점은 계속된...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-27",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026082709121391K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-86a567d8c941ed5ac3aef15d"
   },
   {
     "title": "[자산배분의 창(窓)] 하반기 자산배분, 금의 ‘어부지리 (漁父之利)’에 주목",
@@ -11596,19 +9568,6 @@
     "id": "gh-13254cf484cfa0fd609f4c1d"
   },
   {
-    "title": "Global Equity Insights 9월: 변화의 계절",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-25",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082508551168K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-597350b712217c5aa6133889"
-  },
-  {
     "title": "The Case for Taking a Total Portfolio Approach",
     "source": "AQR",
     "region": "퀀트",
@@ -11635,45 +9594,6 @@
     "id": "gh-565b7cdc6926078d408d3943"
   },
   {
-    "title": "(박주란) 이란 전쟁 6개월, 핵심 질문과 답: 중국 원유 시장과 두더지 잡기",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-24",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082414205897K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-08d84c69e2ee5a6126043930"
-  },
-  {
-    "title": "(박혜란) S&P 500 2분기 실적 Tracker: 금리 경계감 속 2가지 중요한 이벤트",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-24",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082413362337K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박혜란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-97210d116347e1de4a1be421"
-  },
-  {
-    "title": "(양일우) Earnings Tracker: 여전히 AI 밸류체인에서 창출되는 기업 이익 모멘텀",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-24",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082414272022K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-2363d4c0607c650af4251225"
-  },
-  {
     "title": "안전자산의 교체: 국채가 비운 자리, 금이 앉기 시작했다",
     "source": "유안타증권",
     "region": "한국",
@@ -11685,19 +9605,6 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-006a0574f696d021361144c1"
-  },
-  {
-    "title": "(양일우) 글로벌 업종 밸류에이션 점검: 주주환원은 리레이팅을 위한 가장 강력한 수단 중 하나",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-21",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026082115561778K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "양일우",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-874eaf06a76dd0176468b4b1"
   },
   {
     "title": "[자산배분의 창(窓)] AI 데이터센터, 늘어나는 제동장치와 그 함의",
@@ -11752,19 +9659,6 @@
     "id": "gh-b95c93660fa8cd356b3fe947"
   },
   {
-    "title": "(유승민) 美 중간선거와 금융시장: D-75일, 역사적 경험과 시사점",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-20",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026081909442986K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a95770b8d10d605e5bdbfc85"
-  },
-  {
     "title": "[자산배분의 창(窓)] 미국 주택시장의 이상현상 ②: 건설업체들은 높은 재고 물량을 어떻게 감당하고 있을",
     "source": "하나증권",
     "region": "한국",
@@ -11791,58 +9685,6 @@
     "topic": "Factor/Style Investing"
   },
   {
-    "title": "(문준호) 어플라이드 머티어리얼즈 (AMAT US): FY 3Q26 review - 2028년까지 캐파 2배...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-18",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081514073894K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "문준호",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-f5edaf137e9545d843f76e44"
-  },
-  {
-    "title": "(이영진) 앤스로픽(Anthropic, 미국 비상장): 신규 재무 데이터 공개. IPO 밸류에이션은?",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-18",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081808525250K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이영진",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a54d3e5d995dc2c1a9e6bb58"
-  },
-  {
-    "title": "(전종규/금종호) 8월 중국 매크로 시사점: 단기 Bottom, 주식시장 안정화 전망",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-18",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026081815164741K_02_06.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "전종규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-0c3522e261a3dd52323828f4"
-  },
-  {
-    "title": "S&P 500 2분기 실적 Tracker: 지정학 불확실성 속 펀더멘털 장세 복귀 기대",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-18",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026081810440699K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박혜란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-dab5920dfc574dd6a5a4c6d8"
-  },
-  {
     "title": "Why the Weak Yen Matters to Investors | Morgan Stanley",
     "source": "Morgan Stanley",
     "region": "미국",
@@ -11867,45 +9709,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-73ad3b9f64a710b46f6bc591"
-  },
-  {
-    "title": "(박준규) 인튜이티브 머신스 (LUNR US): 위성 제조사로의 체질 변환",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-14",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081409540569K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-cebf27f57be23f68ad08def3"
-  },
-  {
-    "title": "(오동환) 넥슨 재팬 (3659 JP): 이익 저점 통과. 하반기 신작과 주주환원 주목",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-14",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081316285344K_02_07.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "오동환",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-fd9c79dcf07c27445542fc02"
-  },
-  {
-    "title": "(임은영)테슬라(TSLA US): 컨콜 Take-aways: 로보택시를 위한 빌드업 구간",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-14",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081414421894K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "임은영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-b1e88f93f72355962ab16a6a"
   },
   {
     "title": "[일본 금융시장 15문15답] 국채금리·엔화약세·미일공조, 핵심 쟁점에 답하다",
@@ -11960,19 +9763,6 @@
     "id": "gh-4705cad3a152511c3851df5c"
   },
   {
-    "title": "(김동영) MSCI 2026년 8월 정기 리뷰 결과",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-13",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026081309325627K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "김동영",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-b77ce1fdd06611b6595a67fa"
-  },
-  {
     "title": "[자산배분의 창(窓)] 미국 주택시장의 이상현상 ①: 거래는 멈췄는데 왜 집은 계속 나올까?",
     "source": "하나증권",
     "region": "한국",
@@ -11999,32 +9789,6 @@
     "id": "gh-059624d0b46c042e17741a1a"
   },
   {
-    "title": "(박준규) 파이어플라이 에어로스페이스 (FLY US): Alpha 발사 성공은 추가 매출 성장 동력으로",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-12",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081210455779K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-e3e57b7f2d19ca64d726a89e"
-  },
-  {
-    "title": "(유승민) 루멘텀 홀딩스 (LITE US): 중장기 가이던스 상향을 예고",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-12",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081213584446K_02_01.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7af5c60e88374a740a5f57d7"
-  },
-  {
     "title": "El Niño: A Cross-Asset Event | Morgan Stanley",
     "source": "Morgan Stanley",
     "region": "미국",
@@ -12036,32 +9800,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-9985656651b717a950068b37"
-  },
-  {
-    "title": "(박준규) AST스페이스모바일 (ASTS US): 연말 베타 서비스 개시 여부가 최대 관건",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-11",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081113370971K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-445719b989bbda86f76066b4"
-  },
-  {
-    "title": "(박준규) 로켓 랩 (RKLB US): 기록은 깨라고 있는 것. 그러나 발목을 잡은 마진 가이던스",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-11",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026081110055509K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6e5bcdb4556b246b6c86a4e8"
   },
   {
     "title": "Ben Wellington, Two Sigma’s Head of Complex Feature Engines, on the Flirting with Models Podcast - Two Sigma",
@@ -12090,32 +9828,6 @@
     "topic": "국내주식 · 변동성"
   },
   {
-    "title": "(박주란) Commodities Weekly: 금시장에 돌아온 온기, 다음 시선은 물가 지표로",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-10",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026081012125065K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박주란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-eddd7b9c886c2adbd122ee56"
-  },
-  {
-    "title": "S&P 500 2분기 실적 Tracker: 이례적인 실적 가속 환경 속 반도체 과열은 여전히 소화 중",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-10",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026081012392622K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박혜란",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-8faf01cc04aade7fe8385935"
-  },
-  {
     "title": "Ten Lessons on Managing Concentrated Wealth",
     "source": "AQR",
     "region": "퀀트",
@@ -12140,19 +9852,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-4c602a8b01355063ed9a968d"
-  },
-  {
-    "title": "(권범석) K-증시 투자 전략 노트: Vol. 7: 코스닥, 아래보다 위를 볼 때",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-07",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026080713241447K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "권범석",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-24f9c47deb65dbab8364693c"
   },
   {
     "title": "AI’s Spark for the Mortgage Market | Morgan Stanley",
@@ -12192,123 +9891,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-35f6669fca71052dca0c1157"
-  },
-  {
-    "title": "(유승민) 웨스턴 디지털 (WDC US): 더 강해진 업황, 남은 것은 기술 전환 속도",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-06",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080608422671K_02_02.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-080a5e65ddc2c3ba39a5a5d9"
-  },
-  {
-    "title": "(이경자)이퀴닉스(EQIX US): 2Q review: 소버린 AI 수요가 확산되며 가이던스 상향",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-06",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080608344350K_02_05.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "이경자",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ec86cff3c796c547f0e4307c"
-  },
-  {
-    "title": "(정동희) 글로벌 의료미용/화장품 2Q26 Review: Part 1: 더마코스메틱/프리미엄 중심 성장 서사...",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-06",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080610293628K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "정동희",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-6b95108495da169b98517518"
-  },
-  {
-    "title": "(최민하) 월트 디즈니 (DIS US): 실적과 내실, 두 마리 토끼 다 잡았다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-06",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080522554403K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "최민하",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-42aa1d79187d8e112f4b7f90"
-  },
-  {
-    "title": "(홍진현) 써클 인터넷 그룹 (CRCL US): 2Q review: 여전한 스테이블코인 대장주",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-06",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080614280644K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "홍진현",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-b2aa2ac2fb3cfe03cc275fa9"
-  },
-  {
-    "title": "(박준규) 스페이스X (SPCX US): 성장은 증명, Capex 회수는 물음표",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080509264850K_02_04.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "박준규",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-cb1da3ee73596065dd2de832"
-  },
-  {
-    "title": "(수정)(한영수) 캐터필러 (CAT US): 수치도, 내용도 우수한 2분기 실적",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080512285502K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "한영수",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-c8f95d1869535afe11765125"
-  },
-  {
-    "title": "(유승민) 아리스타 네트웍스 (ANET US): 공급 병목 완화로 기대되는 하반기",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=3010%2F2026080509044028K_02_03.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-d2215e4dbc7035d127069061"
-  },
-  {
-    "title": "(유승민) 한국 증시 급락에서 발견된 단초: 재평가의 출발점이 될 수 있다",
-    "source": "삼성증권",
-    "region": "한국",
-    "category": "리서치",
-    "publishedAt": "2026-08-05",
-    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=1010%2F2026080416433612K_02_10.pdf&inlineYn=Y&saveKey=research.pdf",
-    "teaser": "",
-    "author": "유승민",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-a1a414608b0a3a87e58ed632"
   },
   {
     "title": "Insights from Fidelitys portfolio manager Sammy Simnegar | Fidelity",
