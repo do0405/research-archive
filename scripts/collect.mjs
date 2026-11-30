@@ -56,19 +56,6 @@ export function parseMirae(html, now = new Date()) {
   return rows;
 }
 
-export function parseSamsung(html, now = new Date()) {
-  const rows = [];
-  for (const block of html.match(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi) ?? []) {
-    const link = block.match(/<a\s+href="([^"]+\.pdf)"[^>]*title="([^"]+)"/i);
-    const date = block.match(/<td>\s*(\d{4}-\d{2}-\d{2})\s*<\/td>/i);
-    if (!link || !date || !recent(date[1], now)) continue;
-    const title = clean(link[2].replace(/\s*PDF 원문보기.*$/, ''));
-    const cells = [...block.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)];
-    rows.push({ title, source: '삼성증권', region: '한국', category: /퀀트|팩터|factor/i.test(title) ? '퀀트 리서치' : '리서치', publishedAt: date[1], url: canonical(new URL(link[1].replaceAll('&amp;', '&'), 'https://www.samsungpop.com').toString()), teaser: '', author: clean(cells[1]?.[1]), ticker: '', topic: '' });
-  }
-  return rows;
-}
-
 export function parseKoreaInvestment(html, now = new Date()) {
   const rows = [];
   for (const block of html.match(/<li>\s*<a\s+class="view_con"[\s\S]*?<\/li>/gi) ?? []) {
@@ -135,6 +122,8 @@ export function mergeReports(existing, incoming) {
   for (const row of [...existing, ...incoming]) {
     if (!row || !row.title || !/^\d{4}-\d{2}-\d{2}$/.test(row.publishedAt ?? '')) continue;
     let url; try { url = canonical(row.url); } catch { continue; }
+    const hostname = new URL(url).hostname;
+    if (row.source === '삼성증권' || hostname === 'samsungpop.com' || hostname.endsWith('.samsungpop.com')) continue;
     const old = byUrl.get(url);
     byUrl.set(url, { ...old, ...row, id: old?.id || row.id || `gh-${createHash('sha256').update(url).digest('hex').slice(0, 24)}`, url });
   }
@@ -165,18 +154,6 @@ async function collectSitemap(sitemapUrl, source, urlPattern, now, limit = 45) {
   return outcomes.filter(item => item.status === 'fulfilled' && item.value).map(item => item.value);
 }
 
-async function collectSamsung(now) {
-  const endpoint = 'https://www.samsungpop.com/sscommon/jsp/search/research/research_pop.jsp';
-  const results = [];
-  for (let page = 0; page < 12; page++) {
-    const html = await fetchText(`${endpoint}?GUBUN=all&startCount=${page * 7}`);
-    const rows = parseSamsung(html, now);
-    if (!rows.length) break;
-    results.push(...rows);
-  }
-  return results;
-}
-
 async function collectIbk(now) {
   const rows = [];
   for (let page = 1; page <= 6; page++) {
@@ -202,13 +179,12 @@ async function collectYuanta(now) {
 export async function collectAll(now = new Date()) {
   let existing = [];
   try { existing = JSON.parse(await readFile(reportsPath, 'utf8')); } catch { /* First run. */ }
-  let merged = existing;
+  let merged = mergeReports([], existing);
   const checks = [];
   const sources = [
     ['AQR', async () => parseAqr(await fetchText('https://www.aqr.com/insights/research'), now)],
     ['하나증권', async () => parseHana(await fetchText('https://www.hanaw.com/main/research/research/list.cmd?cid=1&pid=1'), now)],
     ['미래에셋증권', async () => parseMirae(await fetchText('https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1521', 'euc-kr'), now)],
-    ['삼성증권', async () => collectSamsung(now)],
     ['한국투자증권', async () => parseKoreaInvestment(await fetchText('https://securities.koreainvestment.com/main/research/Main.jsp'), now)],
     ['IBK투자증권', async () => collectIbk(now)],
     ['유안타증권', async () => collectYuanta(now)],

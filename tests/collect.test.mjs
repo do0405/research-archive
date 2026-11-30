@@ -1,6 +1,13 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { mergeReports, parseAqr, parseArticle, parseHana, parseIbk, parseKoreaInvestment, parseMirae, parseSamsung, parseYuanta } from '../scripts/collect.mjs';
+import { mergeReports, parseAqr, parseArticle, parseHana, parseIbk, parseKoreaInvestment, parseMirae, parseYuanta } from '../scripts/collect.mjs';
+
+test('removed publisher cannot return from saved reports or an incoming feed', () => {
+  const kept = { title: 'Keep', source: 'AQR', publishedAt: '2026-11-30', url: 'https://www.aqr.com/insights/keep' };
+  const removed = { ...kept, source: '삼성증권', url: 'https://www.samsungpop.com/old.pdf' };
+  const renamed = { ...removed, source: 'Other label', url: 'https://samsungpop.com/new.pdf' };
+  assert.deepEqual(mergeReports([removed], [kept, renamed]).map(row => row.source), ['AQR']);
+});
 
 test('AQR listing yields a dated original article link and public introduction', () => {
   const html = '<div class="search-list-v2__item "><a class="cta--black h2" href="/Insights/Research/White-Papers/Test-Study">Test Study</a><p class="article__date">October 7, 2026</p><p class="article__summary">A public &amp; short introduction.</p><p class="eyebrow article__eyebrow">Factors</p></div>';
@@ -24,14 +31,6 @@ test('Mirae listing uses a view page, avoiding the PDF download notice', () => {
   assert.equal(rows.length, 1);
   assert.match(rows[0].url, /messageId=2343289/);
   assert.equal(rows[0].teaser, '원화와 금리');
-});
-
-test('Samsung public listing yields a direct PDF and identifies Korean quant research', () => {
-  const html = '<tr><td class="l"><a href="/common.do?cmd=down&amp;fileName=3010/quant.pdf" title="(김동영) 퀀트 모델 추천 종목 PDF 원문보기(새창열림)">퀀트 모델</a></td><td>김동영</td><td>2026-10-12</td></tr>';
-  const rows = parseSamsung(html, new Date('2026-10-13T00:00:00Z'));
-  assert.equal(rows.length, 1);
-  assert.equal(rows[0].category, '퀀트 리서치');
-  assert.equal(rows[0].url, 'https://www.samsungpop.com/common.do?cmd=down&fileName=3010%2Fquant.pdf');
 });
 
 test('Korea Investment public home listing uses an accessible detail URL', () => {

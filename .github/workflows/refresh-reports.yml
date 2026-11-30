@@ -30,6 +30,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check collector regressions
+        run: node --test tests/*.test.mjs
       - name: Check official public listings
         run: node scripts/collect.mjs
       - name: Preserve results and check history
