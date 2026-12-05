@@ -52,6 +52,136 @@
     "id": "gh-3d5d5d64a4ccbe8860f553f9"
   },
   {
+    "title": "2027 Outlook: Treasury and Fixed Income",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://www.schwab.com/learn/story/fixed-income-outlook",
+    "teaser": "Income is back in the spotlight for 2027 bonds. We favor short- and intermediate-term over longer-term bonds, though interest-rate risk remains.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-6ab96546b75da03228eddfb0"
+  },
+  {
+    "title": "AI Infra Signal 6호 — 칩은 춘추전국, 연결은 황금기",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344755",
+    "teaser": "칩은 춘추전국, 연결은 황금기",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-e622f9bc661eb2f230e410f8"
+  },
+  {
+    "title": "Buffett&#x27;s Lessons for a Volatile Market",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://www.schwab.com/learn/story/buffetts-lessons-volatile-market",
+    "teaser": "Collin Martin and Liz Ann Sonders reflect on Warren Buffett’s investing wisdom and explore market volatility, profits, and the rate outlook.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ecce5249d576de6df8026c34"
+  },
+  {
+    "title": "Jobs Growth Sputters, but Fed Hike Still Expected",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+    "teaser": "November jobs growth fell 6,000, well below the expected 88,000 gain. A Fed rate hike next week still appears likely. Tech stocks dropped sharply early.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7c04a009701c006aa28c8c4f"
+  },
+  {
+    "title": "Macro Week Ahead — AI 낙관론에 신중하게 접근할 연준 (12/7~11)",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344752",
+    "teaser": "AI 낙관론에 신중하게 접근할 연준 (12/7~11)",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-04376a4f43aed4a25b833bf9"
+  },
+  {
+    "title": "NAV Dashboard Weekly — 주가누르기 방지법 통과한 가운데 밸류업 공시 지속",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344774",
+    "teaser": "주가누르기 방지법 통과한 가운데 밸류업 공시 지속",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-40e6e90a2b5a0f77a6e17f28"
+  },
+  {
+    "title": "Sector Views: Monthly Stock Sector Outlook",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://www.schwab.com/learn/story/stock-sector-outlook",
+    "teaser": "Our stock sector outlook is updated monthly and delivers expert insights into the 11 S&P equity sectors, for example Energy, Health Care and Industrials.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-994ce0e44cd4a4bb838f65ba"
+  },
+  {
+    "title": "Today&#x27;s Options Market Update",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
+    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-1e0b6a3437461e7870defba6"
+  },
+  {
+    "title": "Weekly Trader&#x27;s Outlook",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
+    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ef4c996c4bbe6026ab46be74"
+  },
+  {
+    "title": "Why AI and data centers are reshaping high yield opportunities | Robeco Global",
+    "source": "Robeco",
+    "region": "퀀트",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://www.robeco.com/en-int/insights/2026/12/why-ai-and-data-centers-are-reshaping-high-yield-opportunities",
+    "teaser": "Discover how AI and data-center financing are reshaping high yield, creating new credit risks and opportunities beyond the benchmark.",
+    "author": "Robeco",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-9de17a8b77e06a9a13475a09"
+  },
+  {
     "title": "글로벌 마켓 브리핑(12월 4일) — AI가 뒤흔드는 암호화 체계..비트코인 급락, 보안주 급등",
     "source": "미래에셋증권",
     "region": "한국",
@@ -104,6 +234,32 @@
     "id": "gh-4bff77b019383bac1b46fdf7"
   },
   {
+    "title": "마켓 뷰(12월 4일) — 7일째 상승은 1월 이후 처음",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344751",
+    "teaser": "7일째 상승은 1월 이후 처음",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-892ee3e376a51a45556d9e79"
+  },
+  {
+    "title": "뱅크웨어글로벌 (199480/Not Rated) — AX와 디지털자산, 새로운 성장 동력",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344762",
+    "teaser": "AX와 디지털자산, 새로운 성장 동력",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-48a1870d3e0bb600c038aeb8"
+  },
+  {
     "title": "쓰리에이로직스 (177900/Not Rated) — ESL 중심의 외형 회복",
     "source": "미래에셋증권",
     "region": "한국",
@@ -141,6 +297,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-1960ce0172a1bc78d80c0133"
+  },
+  {
+    "title": "양자산업 — 보안이 중요해짐(양자컴퓨터가 한다는 건 X)",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344760",
+    "teaser": "보안이 중요해짐(양자컴퓨터가 한다는 건 X)",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-a2f1fc178ee41511e523ec72"
   },
   {
     "title": "에이치엔에스하이텍 (044990/Not Rated) — ACF가 이끈 외형 성장, 환율에 가려진 이익",
@@ -182,6 +351,19 @@
     "id": "gh-938a557981f7c86a4416fb8e"
   },
   {
+    "title": "유안타 주간 추천종목",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208546&cd006=&cd007=RE02&cd008=",
+    "teaser": "삼성전자 (005930)- 4Q26 예상 매출",
+    "author": "",
+    "ticker": "",
+    "topic": "산업분석",
+    "id": "gh-f6392137acbe67cf65ef616b"
+  },
+  {
     "title": "투자전략:AI 관련주 조정 국면, 어디에 투자할 것인가",
     "source": "한국투자증권",
     "region": "한국",
@@ -206,6 +388,19 @@
     "ticker": "",
     "topic": "JP모간",
     "id": "gh-2946b86b7cb5d19222b06a70"
+  },
+  {
+    "title": "한국 마켓 클로징(12월 4일) — 오픈AI발, 검은 금요일",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-04",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344771",
+    "teaser": "오픈AI발, 검은 금요일",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-c7fbbae08825e55092c99980"
   },
   {
     "title": "[Chemical Reaction] 미국 태양광 232조, 한화솔루션의 경쟁력은 ...",
@@ -260,19 +455,6 @@
     "id": "gh-4b72e76c619178d61fe0e11f"
   },
   {
-    "title": "AI Security Fears Hit Stocks Before Huang Speaks",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-03",
-    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-    "teaser": "Stocks and bitcoin were lower early on worries about potential risk to security from advanced AI models. Nvidia&#x27;s Huang testifies to the Senate this morning.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7c04a009701c006aa28c8c4f"
-  },
-  {
     "title": "Emerging markets: Real tech revenue, macro resilience and attractive valuations | Robeco Global",
     "source": "Robeco",
     "region": "퀀트",
@@ -284,19 +466,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-44c21df89cca991e22d464c6"
-  },
-  {
-    "title": "Today&#x27;s Options Market Update",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-03",
-    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
-    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1e0b6a3437461e7870defba6"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 3일) — AI 기술주 약세..다우는 7거래일 연속↑",
@@ -2377,19 +2546,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-5df1cc95e8ad60367e408b81"
-  },
-  {
-    "title": "Weekly Trader&#x27;s Outlook",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-11-20",
-    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
-    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ef4c996c4bbe6026ab46be74"
   },
   {
     "title": "디지털 자산Daily",
@@ -5315,19 +5471,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-7c608bd36a44d4c2b8ccb9a6"
-  },
-  {
-    "title": "Sector Views: Monthly Stock Sector Outlook",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-10-30",
-    "url": "https://www.schwab.com/learn/story/stock-sector-outlook",
-    "teaser": "Our stock sector outlook is updated monthly and delivers expert insights into the 11 S&P equity sectors, for example Energy, Health Care and Industrials.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-994ce0e44cd4a4bb838f65ba"
   },
   {
     "title": "Simple Wealth Management Solutions for Corporate Executives | Dimensional",

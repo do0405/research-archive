@@ -1,6 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T01:07:09.944Z",
-  "total": 924,
+  "lastCheckedAt": "2026-12-05T07:49:42.889Z",
+  "total": 935,
   "checks": [
     {
       "source": "AQR",
@@ -18,25 +18,23 @@
       "source": "미래에셋증권",
       "status": "ok",
       "found": 10,
-      "added": 10
+      "added": 7
     },
     {
       "source": "한국투자증권",
-      "status": "ok",
-      "found": 4,
-      "added": 4
+      "status": "error",
+      "detail": "HTTP 403"
     },
     {
       "source": "IBK투자증권",
-      "status": "ok",
-      "found": 60,
-      "added": 12
+      "status": "error",
+      "detail": "최근 1년 공개 자료 없음"
     },
     {
       "source": "유안타증권",
       "status": "ok",
       "found": 50,
-      "added": 6
+      "added": 1
     },
     {
       "source": "Goldman Sachs",
@@ -59,7 +57,7 @@
     {
       "source": "Charles Schwab",
       "status": "ok",
-      "found": 7,
+      "found": 9,
       "added": 2
     },
     {
@@ -71,20 +69,20 @@
     {
       "source": "Robeco",
       "status": "ok",
-      "found": 29,
+      "found": 30,
       "added": 1
     },
     {
       "source": "Man Group",
       "status": "ok",
       "found": 16,
-      "added": 2
+      "added": 0
     },
     {
       "source": "Dimensional",
       "status": "ok",
       "found": 38,
-      "added": 1
+      "added": 0
     },
     {
       "source": "Two Sigma",
