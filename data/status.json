@@ -1,6 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T07:38:06.954Z",
-  "total": 935,
+  "lastCheckedAt": "2026-12-07T08:17:59.768Z",
+  "total": 960,
   "checks": [
     {
       "source": "AQR",
@@ -18,23 +18,25 @@
       "source": "미래에셋증권",
       "status": "ok",
       "found": 10,
-      "added": 0
+      "added": 10
     },
     {
       "source": "한국투자증권",
-      "status": "error",
-      "detail": "HTTP 403"
+      "status": "ok",
+      "found": 4,
+      "added": 4
     },
     {
       "source": "IBK투자증권",
-      "status": "error",
-      "detail": "최근 1년 공개 자료 없음"
+      "status": "ok",
+      "found": 60,
+      "added": 5
     },
     {
       "source": "유안타증권",
       "status": "ok",
       "found": 50,
-      "added": 0
+      "added": 6
     },
     {
       "source": "Goldman Sachs",
@@ -63,7 +65,7 @@
     {
       "source": "Fidelity",
       "status": "ok",
-      "found": 19,
+      "found": 18,
       "added": 0
     },
     {
