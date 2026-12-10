@@ -1,6 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T11:27:51.626Z",
-  "total": 991,
+  "lastCheckedAt": "2026-12-10T14:30:40.840Z",
+  "total": 1010,
   "checks": [
     {
       "source": "AQR",
@@ -12,13 +12,13 @@
       "source": "하나증권",
       "status": "ok",
       "found": 10,
-      "added": 0
+      "added": 1
     },
     {
       "source": "미래에셋증권",
       "status": "ok",
       "found": 10,
-      "added": 10
+      "added": 9
     },
     {
       "source": "한국투자증권",
@@ -63,8 +63,8 @@
     {
       "source": "Fidelity",
       "status": "ok",
-      "found": 18,
-      "added": 0
+      "found": 19,
+      "added": 3
     },
     {
       "source": "Robeco",
