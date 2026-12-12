@@ -1,5 +1,18 @@
 [
   {
+    "title": "[Earnings Revision] 12월 3주차",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-12",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2344924",
+    "teaser": "",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-4e3d8de5b33d88c91cc2fd69"
+  },
+  {
     "title": "[QWER] 12월 2주차 - 4분기 배당수익률 상위 20선",
     "source": "유안타증권",
     "region": "한국",
@@ -39,6 +52,19 @@
     "id": "gh-2443765970eafa4aed5f92bc"
   },
   {
+    "title": "2027 Outlook: Between Disruption and Equilibrium",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-11",
+    "url": "https://www.schwab.com/learn/story/market-outlook",
+    "teaser": "Investors face a range of interlinked forces with the advance of AI, the geopolitically fragmenting world order, and ongoing inflation pressures.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-6441370e99f754f98e5d1542"
+  },
+  {
     "title": "Energy Bites — 3Q26 미국 태양광 설치량 발표 코멘트",
     "source": "미래에셋증권",
     "region": "한국",
@@ -65,6 +91,19 @@
     "id": "gh-5699fb776825954e66d51d72"
   },
   {
+    "title": "Market Snapshot | December 2026",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-11",
+    "url": "https://www.schwab.com/learn/story/market-snapshot",
+    "teaser": "Liz Ann Sonders, Chief Investment Strategist, shares her perspective on the U.S. stock market and economy in this monthly Market Snapshot video.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-98b192e8d50d7584606ef058"
+  },
+  {
     "title": "NAV Weekly Dashboard — 제도의 변화가 만들어 내는 할인율 축소",
     "source": "미래에셋증권",
     "region": "한국",
@@ -89,6 +128,32 @@
     "ticker": "",
     "topic": "",
     "id": "gh-7c04a009701c006aa28c8c4f"
+  },
+  {
+    "title": "Today&#x27;s Options Market Update",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-11",
+    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
+    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-1e0b6a3437461e7870defba6"
+  },
+  {
+    "title": "Weekly Trader&#x27;s Outlook",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-11",
+    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
+    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ef4c996c4bbe6026ab46be74"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 11일) — 고물가와 AI인프라 투자 경계감..다우 3%↓",
@@ -312,6 +377,19 @@
     "id": "gh-a37459e8fcc76271eb7b8331"
   },
   {
+    "title": "Is Momentum Hiding In Your Portfolio? | Man Group",
+    "source": "Man Group",
+    "region": "퀀트",
+    "category": "리서치",
+    "publishedAt": "2026-12-10",
+    "url": "https://www.man.com/insights/momentum-hiding-in-portfolio",
+    "teaser": "A portfolio may appear broadly diversified while still making one big momentum bet. We explore the impact of hidden momentum exposure.",
+    "author": "Man Group",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-1b7cbe8ef5528f2d6812ec97"
+  },
+  {
     "title": "Michael Kitces on Building the Business You (and Your Clients) Want | Dimensional",
     "source": "Dimensional",
     "region": "퀀트",
@@ -323,19 +401,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-9a1e4f047b05c2fefe3814c0"
-  },
-  {
-    "title": "Today&#x27;s Options Market Update",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-10",
-    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
-    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1e0b6a3437461e7870defba6"
   },
   {
     "title": "Verb Tense with Value Performance | Dimensional",
@@ -1378,17 +1443,17 @@
     "id": "gh-994ce0e44cd4a4bb838f65ba"
   },
   {
-    "title": "Weekly Trader&#x27;s Outlook",
-    "source": "Charles Schwab",
-    "region": "미국",
+    "title": "The Biggest ETF Investing Mistakes—and How to Avoid Them | Dimensional",
+    "source": "Dimensional",
+    "region": "퀀트",
     "category": "리서치",
     "publishedAt": "2026-12-04",
-    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
-    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
-    "author": "Charles Schwab",
+    "url": "https://www.dimensional.com/us-en/insights/the-biggest-etf-investing-mistakes-and-how-to-avoid-them",
+    "teaser": "Episode FPF2 of “The Informed Investor” podcast explores the evolution of ETFs, the importance of disciplined investing, and how AI is reshaping the financial advice industry.",
+    "author": "Dimensional",
     "ticker": "",
     "topic": "",
-    "id": "gh-ef4c996c4bbe6026ab46be74"
+    "id": "gh-ab1ea3d4e3029499c5571a51"
   },
   {
     "title": "Why AI and data centers are reshaping high yield opportunities | Robeco Global",
