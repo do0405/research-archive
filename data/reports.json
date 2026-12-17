@@ -1,5 +1,161 @@
 [
   {
+    "title": "[IBKS Daily] Morning Brief(261217)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12525",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-cce9bcb7cef04e6f05562046"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12523",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-cdab536257f388814ef0a38c"
+  },
+  {
+    "title": "Peak-Out의 두 단서 (II), 변동성 완화와 스프레드 축소",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208666&cd006=&cd007=RB30&cd008=RB30B",
+    "teaser": "남은 연말부터 1월 FOMC 이전까지 기술주",
+    "author": "",
+    "ticker": "",
+    "topic": "투자전략",
+    "id": "gh-9b671d26255e21380c7c7d20"
+  },
+  {
+    "title": "글로벌 마켓 브리핑(12월 17일) — 달러, 금리, 유가 상승에도..나스닥 1.5%↑",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345007",
+    "teaser": "달러, 금리, 유가 상승에도..나스닥 1.5%↑",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-8a3a5c8bcc520d77f4d8de57"
+  },
+  {
+    "title": "디지털 자산Daily",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208674&cd006=&cd007=RE02&cd008=",
+    "teaser": "본 내용은 투자 판단의 참고 사항이며, 투자판",
+    "author": "",
+    "ticker": "",
+    "topic": "산업분석",
+    "id": "gh-936dc5460a184de6c602267d"
+  },
+  {
+    "title": "딜리셔스 (483350):IPO 업데이트: 패션 B2B 플랫폼 강자로 부상 중",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "기업Note",
+    "publishedAt": "2026-12-17",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162404&jkGubun=6",
+    "teaser": "동대문 패션 B2B 플랫폼 기업딜리셔스는 동대문 패션 도매 사업자와 국내외 소매 사업자를 연결하는 B2B 플랫폼(신상마켓)을 운영하는 기업이다. 소매 사업자는 과거 심야에 동대문 시장을 직접 방문해 상품을 골라야 했다. 신상마켓은 소매 사업자의 상품 탐색, 거래처 관리, 주문 과정을 온라인으로 옮겨 편리함을 제공한다. 플랫폼 이용은 무료이며, 매출은 도매와 소매 양측에 판매하는 부가...",
+    "author": "홍예림",
+    "ticker": "",
+    "topic": "기업Note",
+    "id": "gh-ee8801d1e3ce01240ac74ddd"
+  },
+  {
+    "title": "마켓 부(12월 17일) — 반도체, Up",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345012",
+    "teaser": "반도체, Up",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-c7f9370957556c6ff49c81c4"
+  },
+  {
+    "title": "부동산:상하이에 이어 선전도 기존주택 가격 전년동월대비 상승 전환",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "국태해통증권 산업분석",
+    "publishedAt": "2026-12-17",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162411&jkGubun=6",
+    "teaser": "지난 보고서에서는 8·28 부동산 신규 정책 시행으로 기존 재고 소진이 본격화될 것으로 전망했다. 이번 중앙경제공작회의에서는 더 나아가 신규 공급 제한과 재고 부담 완화를 명확히 제시했다. 따라서 향후 부동산 투자는 더욱 위축될 것으로 예상되며, 산업구조 전환을 통해 리스크 대응이 필요하다고 판단한다.",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "국태해통증권 산업분석",
+    "id": "gh-201d39903c64dec51ce7dc52"
+  },
+  {
+    "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.17)",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208673&cd006=&cd007=RB30&cd008=RB30B",
+    "teaser": "■ AI 한줄평- 이번 주 초 낙폭을 되돌린",
+    "author": "",
+    "ticker": "",
+    "topic": "투자전략",
+    "id": "gh-747ee502299801d057b32ef6"
+  },
+  {
+    "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.17)",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208672&cd006=&cd007=RB30&cd008=RB30B",
+    "teaser": "■ AI 한줄평- 이번 주 초 낙폭을 되돌린",
+    "author": "",
+    "ticker": "",
+    "topic": "투자전략",
+    "id": "gh-5c1acfb0fb4944e74218b636"
+  },
+  {
+    "title": "지리자동차(00175 HKG):글로벌 시장 개척에 새로운 진전",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "국태해통증권 기업분석",
+    "publishedAt": "2026-12-17",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162410&jkGubun=6",
+    "teaser": "2026년 프리미엄 차량 판매와 수출이 큰 폭으로 증가하면서 회사의 수익성이 뚜렷하게 개선될 전망이다. 당사는 2026년 경영실적이 양호할 것으로 전망한다.",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "국태해통증권 기업분석",
+    "id": "gh-9b35df8cbef8259b37c79b9c"
+  },
+  {
+    "title": "한패스 (408470):IPO 기업 업데이트: 성공적인 외연 확장",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "기업Note",
+    "publishedAt": "2026-12-17",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162403&jkGubun=6",
+    "teaser": "점유율 확대 전략의 성과 확인 외국인 거주자의 생활금융 플랫폼으로 자리잡은 한패스에 주목한다. 동사는 해외송금 시장에서 확보한 경쟁력을 바탕으로, 결제, 구인구직, 대출 비교 등으로 서비스 영역을 확장하고 있다. 2026년부터는 비송금 사업의 성장 기반을 확보하기 위해 송금 수수료 할인 등 적극적인 점유율 확대 전략을 실시했으며, 이에 따라 가입자 수는 2025년 말 115만명에서 ...",
+    "author": "정태준",
+    "ticker": "",
+    "topic": "기업Note",
+    "id": "gh-5babc30ea82dd07d88310c81"
+  },
+  {
     "title": "[2027년 전망] Biz플랫폼 — 변혁의 시대 : 계획보다 이행 실적",
     "source": "미래에셋증권",
     "region": "한국",
@@ -11,6 +167,58 @@
     "ticker": "",
     "topic": "",
     "id": "gh-e51453030ae8b4bf329f6ccf"
+  },
+  {
+    "title": "[IBKS Daily] Morning Brief(261216)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-16",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12521",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-8f275a735203523ce7aa8492"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-16",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12519",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ddc1eff98004bc05dfbe7847"
+  },
+  {
+    "title": "2027 Outlook: Municipal Bonds",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-16",
+    "url": "https://www.schwab.com/learn/story/municipal-bond-outlook",
+    "teaser": "We think muni yields are currently attractive after taxes for investors in higher tax brackets, but inflation and supply could pressure returns in 2027.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-d3f85dce9377e104dd7f9971"
+  },
+  {
+    "title": "3 Mistakes to Avoid When Making a Large Portfolio Withdrawal",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-16",
+    "url": "https://www.schwab.com/learn/story/3-mistakes-to-avoid-when-making-large-portfolio-withdrawal",
+    "teaser": "How to manage a large portfolio withdrawal without throwing the rest of your finances out of whack. Learn 3 common mistakes to avoid and ways to limit taxes.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-cdd465e5886028355a1dd0e3"
   },
   {
     "title": "China AI Model — 최상위권에 근접한 가성비 모델",
@@ -50,6 +258,19 @@
     "ticker": "",
     "topic": "기업분석",
     "id": "gh-0c4a4e77fd2b8a8a0117a1ff"
+  },
+  {
+    "title": "Tech Stocks Rise Early, Try to Regain Footing",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-16",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+    "teaser": "Chip and AI names were early leaders after yesterday&#x27;s sell-off sent the S&P 500 to eight-month lows. Retail sales were relatively strong below the surface.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7c04a009701c006aa28c8c4f"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 16일) — 다우·나스닥, 연초 대비 마이너스권 재진입",
@@ -143,6 +364,32 @@
     "id": "gh-70d77dbcda33a86a4d092254"
   },
   {
+    "title": "[IBKS Daily] Morning Brief(261215)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-15",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12517",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-f342fab772bcacf51a0edabc"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-15",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12515",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-b369ee3faa2b19d3d89c205c"
+  },
+  {
     "title": "[자산배분의 창(窓)] 엔스케일 건설 중단, 예상된 결과이나 자금경색 신호는 아냐..",
     "source": "하나증권",
     "region": "한국",
@@ -182,6 +429,19 @@
     "id": "gh-ec16e31724c67e7852529860"
   },
   {
+    "title": "AI selloff: 5 critical signs to watch | Fidelity",
+    "source": "Fidelity",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-15",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/market-commentary",
+    "teaser": "5 signs to watch for a slowdown of the AI boom, and what a slowdown could mean for the economy.",
+    "author": "Fidelity",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-9b758d91c7cbf7e4ec414b17"
+  },
+  {
     "title": "Dimensional ETF Trading Report | Dimensional",
     "source": "Dimensional",
     "region": "퀀트",
@@ -208,17 +468,17 @@
     "id": "gh-e2238cedf5f4da3313b8ec44"
   },
   {
-    "title": "Stocks Rebound Early on Oracle, Mixed PPI Readings",
-    "source": "Charles Schwab",
-    "region": "미국",
+    "title": "The Great AI Race: US versus China | Man Group",
+    "source": "Man Group",
+    "region": "퀀트",
     "category": "리서치",
     "publishedAt": "2026-12-15",
-    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-    "teaser": "Oracle&#x27;s earnings gave stocks an early lift, while mixed PPI data showed headline wholesale prices falling slightly but core PPI up more than expected.",
-    "author": "Charles Schwab",
+    "url": "https://www.man.com/insights/great-ai-race-us-vs-china",
+    "teaser": "China's AI story has evolved from catch-up, to contender, to co-leader. Chinese labs are now releasing models close enough to US frontier models to matter, and at prices that make the Western AI business model look exposed.",
+    "author": "Man Group",
     "ticker": "",
     "topic": "",
-    "id": "gh-7c04a009701c006aa28c8c4f"
+    "id": "gh-7574dfcf66e19eafdfa61cdf"
   },
   {
     "title": "Today&#x27;s Options Market Update",
@@ -312,6 +572,32 @@
     "id": "gh-c647500ea9bd54d6510c3577"
   },
   {
+    "title": "[IBKS Daily] Morning Brief(261214)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-14",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12511",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-beca0aa754e9f4a653c737ac"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-14",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12513",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-852c75168f40fa65c9593218"
+  },
+  {
     "title": "[리서치센터] 2026년도 12월 리서치 Top-Picks Follow up",
     "source": "유안타증권",
     "region": "한국",
@@ -362,6 +648,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-221b8ebbc3e71a02264efed5"
+  },
+  {
+    "title": "Insights from Fidelitys portfolio manager Julia Pei | Fidelity",
+    "source": "Fidelity",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-14",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/julia-pei-flight",
+    "teaser": "Insights and perspective from Julia Pei on investments, the economy, and the market.",
+    "author": "Fidelity",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-799799ead397190d7c137162"
   },
   {
     "title": "Weekly Flow Monitor — 한국 현물·선물/옵션·ETF 매매 동향(12/7~12/11)",
@@ -531,6 +830,32 @@
     "ticker": "",
     "topic": "",
     "id": "gh-c4a8445295c7b36ac6e237cc"
+  },
+  {
+    "title": "[IBKS Daily] Morning Brief(261211)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-11",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12507",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7f284198d53ce2016f8f9b6e"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-11",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12509",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-9aa231db09c517e43e981433"
   },
   {
     "title": "[QWER] 12월 2주차 - 4분기 배당수익률 상위 20선",
@@ -806,6 +1131,45 @@
     "id": "gh-7818f83312ab1a974b2fac31"
   },
   {
+    "title": "[Chemical Reaction] 미쓰이화학의 JSR 인수가 국내 화학업체에 주...",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-10",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12505",
+    "teaser": "",
+    "author": "이동욱",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-b79b4774fdc1eea40b58171d"
+  },
+  {
+    "title": "[IBKS Daily] Morning Brief(261210)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-10",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12503",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-61431ca56e0bfc72a31f9910"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-10",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12501",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-aaa497dc8f9dd2f77144828e"
+  },
+  {
     "title": "[높아진 점도표, 달라지지 않은 대응 강도] 12월 FOMC 리뷰: 점도표 상향의 내용과 거시경제적 시사점",
     "source": "유안타증권",
     "region": "한국",
@@ -1053,6 +1417,45 @@
     "id": "gh-27339dc5bf6aa2bd35ddf97d"
   },
   {
+    "title": "[Chemical Reaction] 여수 재편, 불황기의 손익분기점이 낮아진다",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-09",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12499",
+    "teaser": "",
+    "author": "이동욱",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-62c75080afbaf417f67cc2ac"
+  },
+  {
+    "title": "[IBKS Daily] Morning Brief(261209)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-09",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12497",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-b3e6c47fc437637e8576f991"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-09",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12495",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-a24e49c776a255ff506d7772"
+  },
+  {
     "title": "2027 Credit Outlook: Higher Yields Require a Higher Bar | Man Group",
     "source": "Man Group",
     "region": "퀀트",
@@ -1287,6 +1690,32 @@
     "id": "gh-972c47b765a247c6c4672e2c"
   },
   {
+    "title": "[IBKS Daily] Morning Brief(261208)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-08",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12485",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-448326356ccb9ad211f78a5a"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-08",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12483",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-8b333e252df982f089aa2162"
+  },
+  {
     "title": "[Special situation report] 테슬라 x 스페이스X — 지금은 아니지만, 가능성은 확인",
     "source": "미래에셋증권",
     "region": "한국",
@@ -1298,6 +1727,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-a9c9d292400a1ce4afe40950"
+  },
+  {
+    "title": "[호텔] 환율도 막지 못하는 방한 수요",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-08",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12493",
+    "teaser": "",
+    "author": "남성현",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-b40a4ff7983ed272c9cf342e"
   },
   {
     "title": "Investing in the materials behind AI and electrification | Robeco Global",
@@ -1469,6 +1911,19 @@
     "id": "gh-06f35d5aaa593d811b2196d5"
   },
   {
+    "title": "[AI Money Map 07] 더 가팔라지는 AI 마라톤: 빅테크 현금흐름 역...",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-07",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12479",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-54db9ff0cc4b7120979149a1"
+  },
+  {
     "title": "[IBKS Daily] Morning Brief(261207)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -1508,6 +1963,19 @@
     "id": "gh-d15ac1d0eb43cc4ea2563a32"
   },
   {
+    "title": "[조선] 2027년, 수주의 양보다는 구성이 중요해지는 해",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-07",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12481",
+    "teaser": "",
+    "author": "장성호",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-2135ca0c49e696709786f956"
+  },
+  {
     "title": "[펀드 플로우 Weekly] 주식형 펀드 순유입 축소, 채권형 펀드 3주 연속 순유출",
     "source": "유안타증권",
     "region": "한국",
@@ -1545,6 +2013,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-735d1d83b0c485fc464468c1"
+  },
+  {
+    "title": "Insights from Fidelitys portfolio manager Steve Buller | Fidelity",
+    "source": "Fidelity",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-07",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/steve-buller-office",
+    "teaser": "Insights and perspective from Steve Buller on investments, the economy, and the market.",
+    "author": "Fidelity",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-a7f764a0dd9d7ad808cea0cf"
   },
   {
     "title": "Weekly Flow Monitor — 한국 현물·선물/옵션·ETF 매매 동향(11/30~12/4)",
@@ -3599,6 +4080,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-5c92707157cd2801dc214d4a"
+  },
+  {
+    "title": "2027 sector outlook: Which sectors should you invest in? | Fidelity",
+    "source": "Fidelity",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-11-25",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/sector-outlook-2027",
+    "teaser": "Not sure where to invest in 2027? Here",
+    "author": "Fidelity",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-8ee88a1f3e0e5e892aff8c85"
   },
   {
     "title": "Go Global for Diversification That Travels Well | Dimensional",
@@ -12324,19 +12818,6 @@
     "id": "gh-b21096ef39c69458a66b3ef7"
   },
   {
-    "title": "Bond selloff: What has been causing it and what to know | Fidelity",
-    "source": "Fidelity",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-09-09",
-    "url": "https://www.fidelity.com/learning-center/trading-investing/market-commentary",
-    "teaser": "The bond market has been unusually volatile lately. Here is what is behind the recent bond selloff and what investors may expect going forward.",
-    "author": "Fidelity",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-9b758d91c7cbf7e4ec414b17"
-  },
-  {
     "title": "Concerns over US Government Debt | Dimensional",
     "source": "Dimensional",
     "region": "퀀트",
@@ -13765,6 +14246,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-b640d9a04c5685db9b2d07d9"
+  },
+  {
+    "title": "Going Beyond Indexing | Dimensional",
+    "source": "Dimensional",
+    "region": "퀀트",
+    "category": "리서치",
+    "publishedAt": "2026-02-12",
+    "url": "https://www.dimensional.com/us-en/insights/going-beyond-indexing",
+    "teaser": "Dimensional goes beyond indexing to add value for investors—and our track record shows it. Since 1982, the US Micro Cap Portfolio, our longest-running strategy, has outperformed its benchmark to deliver higher growth of wealth.",
+    "author": "Dimensional",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-549a0d136c4a2b825d00f0c0"
   },
   {
     "title": "A Trillion Reasons to Give Thanks | Dimensional",
