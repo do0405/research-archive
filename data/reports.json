@@ -39,6 +39,19 @@
     "id": "gh-ba8e27d6f1c9b6eccece1b5c"
   },
   {
+    "title": "2027 Market Outlook: U.S. Economy & Equities",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://www.schwab.com/learn/story/2027-market-outlook-us-economy-equities",
+    "teaser": "What lies ahead for investors in 2027? Liz Ann Sonders and Kevin Gordon explore slowing AI investment, persistent inflation, and market volatility.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-05664bb87a4c4f08cd308d18"
+  },
+  {
     "title": "2027년, 기대는 끝났다! 이제 숫자가 답할 차례!",
     "source": "유안타증권",
     "region": "한국",
@@ -50,6 +63,19 @@
     "ticker": "",
     "topic": "산업분석",
     "id": "gh-c603e7d119c03750b02336c0"
+  },
+  {
+    "title": "AI Infra Signal 7호 — AI 수요의 자기증식이 시작됐다",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345049",
+    "teaser": "AI 수요의 자기증식이 시작됐다",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-d58bd6526b7c774f38a55094"
   },
   {
     "title": "IPARK현대산업개발: 마진은 올라왔고, 이제는 매출이 올라올 차례다!",
@@ -78,6 +104,19 @@
     "id": "gh-c5b6fb231d27068e583432e5"
   },
   {
+    "title": "NAV Dashboard Weekly — 지주 할인 축소 재료가 쌓이고 있다",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345059",
+    "teaser": "지주 할인 축소 재료가 쌓이고 있다",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-f87e2231f5901f822e0e8220"
+  },
+  {
     "title": "RF머트리얼즈 (327260):제자리를 찾아갈 주가",
     "source": "한국투자증권",
     "region": "한국",
@@ -89,6 +128,45 @@
     "ticker": "",
     "topic": "기업Note",
     "id": "gh-4872e53e89729265524342f3"
+  },
+  {
+    "title": "Stocks Slip Early After Micron Fails to Impress",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+    "teaser": "Memory chip giant Micron fell 5% in early trading after guidance looked conservative to some investors. Stocks slipped on tech weakness. Sentiment data looms.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7c04a009701c006aa28c8c4f"
+  },
+  {
+    "title": "Today&#x27;s Options Market Update",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
+    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-1e0b6a3437461e7870defba6"
+  },
+  {
+    "title": "Weekly Trader&#x27;s Outlook",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
+    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ef4c996c4bbe6026ab46be74"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 18일) — 유가와 금리와 반도체주의 급등",
@@ -221,6 +299,19 @@
     "id": "gh-ddbb481c0bff8efb7019feaf"
   },
   {
+    "title": "월스트리트파인더 Ep.219 — 2027년 미리보기: Monthly Playbook",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345048",
+    "teaser": "2027년 미리보기: Monthly Playbook",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-9eb970a0bc084ba86a405cb9"
+  },
+  {
     "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.18)",
     "source": "유안타증권",
     "region": "한국",
@@ -245,6 +336,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-532305c8218e1fc5ba4a4ce2"
+  },
+  {
+    "title": "한국&중국 마켓 클로징(12월 18일) — 반도체 주춤, 바이오·조선 강세",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-18",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345056",
+    "teaser": "반도체 주춤, 바이오·조선 강세",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-1d7eb228e06ffcb5ff1d915c"
   },
   {
     "title": "현대건설: 본업은 회복 중! 원전도 곧 몰려온다!",
@@ -286,6 +390,19 @@
     "id": "gh-cdab536257f388814ef0a38c"
   },
   {
+    "title": "2027 Systematic Equities Outlook – How AI Capex Became the Tail Wagging the Dog | Man Group",
+    "source": "Man Group",
+    "region": "퀀트",
+    "category": "퀀트 리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://www.man.com/insights/systematic-equities-outlook-2027",
+    "teaser": "As we enter 2027, a more sober market would like proof that big tech’s AI spending spree will pay off.",
+    "author": "Man Group",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7a0249d488f776753bce344b"
+  },
+  {
     "title": "Consumer trends in 2027 | Robeco Global",
     "source": "Robeco",
     "region": "퀀트",
@@ -297,6 +414,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-7db6ae1570577f7624dd3c9f"
+  },
+  {
+    "title": "Coping with Higher Prices | Dimensional",
+    "source": "Dimensional",
+    "region": "퀀트",
+    "category": "리서치",
+    "publishedAt": "2026-12-17",
+    "url": "https://www.dimensional.com/us-en/insights/coping-with-higher-prices",
+    "teaser": "Worried about higher consumer prices? Learn why stocks have historically outpaced rising consumer prices, even during periods of high inflation.",
+    "author": "Dimensional",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-e1fb4a8998b48d7ad62a1248"
   },
   {
     "title": "Energy Bites — 증산의 걸림돌, 인력과 비용",
@@ -338,19 +468,6 @@
     "id": "gh-9b671d26255e21380c7c7d20"
   },
   {
-    "title": "Stocks Build on Gains Ahead of Lutnick, Micron",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-17",
-    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-    "teaser": "Stocks climbed again early after Wednesday&#x27;s rally, awaiting Senate testimony by Commerce Secretary Lutnick on chip exports. Micron reports later.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7c04a009701c006aa28c8c4f"
-  },
-  {
     "title": "Sustainable investing: The resilience premium | Robeco Global",
     "source": "Robeco",
     "region": "퀀트",
@@ -362,19 +479,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-3b8741c9e4b48a516dbf5618"
-  },
-  {
-    "title": "Today&#x27;s Options Market Update",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-17",
-    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
-    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1e0b6a3437461e7870defba6"
   },
   {
     "title": "What could shape the markets in 2027?",
@@ -1337,19 +1441,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-cee856495704311659bd828c"
-  },
-  {
-    "title": "Weekly Trader&#x27;s Outlook",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-11",
-    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
-    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ef4c996c4bbe6026ab46be74"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 11일) — 고물가와 AI인프라 투자 경계감..다우 3%↓",
