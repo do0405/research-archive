@@ -1,6 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-19T05:15:37.679Z",
-  "total": 1144,
+  "lastCheckedAt": "2026-12-20T05:04:42.759Z",
+  "total": 1146,
   "checks": [
     {
       "source": "AQR",
@@ -18,7 +18,7 @@
       "source": "미래에셋증권",
       "status": "ok",
       "found": 10,
-      "added": 4
+      "added": 0
     },
     {
       "source": "한국투자증권",
@@ -32,8 +32,9 @@
     },
     {
       "source": "유안타증권",
-      "status": "error",
-      "detail": "최근 1년 공개 자료 없음"
+      "status": "ok",
+      "found": 50,
+      "added": 1
     },
     {
       "source": "Goldman Sachs",
@@ -57,7 +58,7 @@
       "source": "Charles Schwab",
       "status": "ok",
       "found": 9,
-      "added": 1
+      "added": 0
     },
     {
       "source": "Fidelity",
@@ -75,12 +76,12 @@
       "source": "Man Group",
       "status": "ok",
       "found": 23,
-      "added": 1
+      "added": 0
     },
     {
       "source": "Dimensional",
       "status": "ok",
-      "found": 38,
+      "found": 39,
       "added": 1
     },
     {
