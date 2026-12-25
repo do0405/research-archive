@@ -39,6 +39,45 @@
     "id": "gh-395430e6b4a2bb7f0c483149"
   },
   {
+    "title": "Agentic AI in investment research: automate, structure or delegate? | Robeco Global",
+    "source": "Robeco",
+    "region": "퀀트",
+    "category": "리서치",
+    "publishedAt": "2026-12-24",
+    "url": "https://www.robeco.com/en-int/insights/2026/12/agentic-ai-in-investment-research-automate-structure-or-delegate",
+    "teaser": "Discover when agentic AI adds value to investment research and how to balance automation, structured workflows and human judgment.",
+    "author": "Robeco",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-429677cc86b078de231e9f9b"
+  },
+  {
+    "title": "Stocks Up in Shortened Session After Trade Truce",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-24",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+    "teaser": "Major indexes continued to rise early in a shortened session that ends at 1 p.m. ET. The market got a boost from China and the U.S. extending a trade truce.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7c04a009701c006aa28c8c4f"
+  },
+  {
+    "title": "V2X(VVX USA):2027년 군용기 MRO 대형 수주전 본격화",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "스티펠 기업분석",
+    "publishedAt": "2026-12-24",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162599&jkGubun=6",
+    "teaser": "2027년은 군용기 정비 분야에서 대규모 사업자 선정이 잇따르는 해가 될 전망이다. 당사 집계에 따르면 2027년 12월까지 사업자 선정이 예정된 계약 규모는 100억 달러 이상으로 2021~2025년 연평균의 약 2.7배에 달한다. 전체 계약액 중 V2X가 재수주해야 하는 기존 사업 비중이 15% 미만이라는 점에서 계약 구성도 V2X에 유리하다. V2X는 약 37억달러 규모의 독립...",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "스티펠 기업분석",
+    "id": "gh-e9d24ea89f5553ad1b5dbb7e"
+  },
+  {
     "title": "건설:새해에도 계속될 수주 기대감",
     "source": "한국투자증권",
     "region": "한국",
@@ -117,6 +156,19 @@
     "id": "gh-834c3f9de52a914f153ad934"
   },
   {
+    "title": "샤크닌자(SN USA):FDA 안전성 검토, 실적 영향은 제한적이나 단기 변동성 확대",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "스티펠 기업분석",
+    "publishedAt": "2026-12-24",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162598&jkGubun=6",
+    "teaser": "미국 식품의약국(FDA)은 크라이오글로우(CryoGlow) 및 크라이오글로우 플러스(CryoGlow Plus) 마스크 사용과 관련해 보고된 안구 및 피부 부작용 사례를 검토하고 있으나 리콜이나 판매 중단을 요청하지는 않았다. 당사는 크라이오글로우를 포함한 피부관리 기기가 샤크닌자의 4분기 매출에서 약 2~3%, 최근 12개월 매출에서 약 1~3%를 차지하는 것으로 추정한다. 상쇄 요...",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "스티펠 기업분석",
+    "id": "gh-6bb47d4305fa4dd2364a859a"
+  },
+  {
     "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.24)",
     "source": "유안타증권",
     "region": "한국",
@@ -141,6 +193,19 @@
     "ticker": "",
     "topic": "국태해통증권 산업분석",
     "id": "gh-2887462f00f477772f70d9c4"
+  },
+  {
+    "title": "화장품 Bi-weekly:Charts of week: 12월도 화장품 수출이 좋은 이유",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "산업Note",
+    "publishedAt": "2026-12-24",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162617&jkGubun=6",
+    "teaser": "이번 주 Review & Issue: 일시적으로 높아진 차익실현 니즈 이번 주(12.16~12.24) 시장의 반등에도 불구하고 화장품 섹터의 주가 흐름은 다소 아쉬웠다(코스피 +1.8% WoW vs. 당사 커버리지 평균 -5.5% WoW). 12월 1~20일 화장품 수출데이터가 굉장히 양호했음에도 불구하고 섹터가 조정을 받았는데, 화장품 산업 내 큰 특이사안이 없기 때문에 ...",
+    "author": "김명주",
+    "ticker": "",
+    "topic": "산업Note",
+    "id": "gh-3c10ecef51757030d8ab230f"
   },
   {
     "title": "[Europe Tracker] 유럽 11월 BEV YoY +61.9%, YTD 점유율 24.2%까...",
@@ -232,19 +297,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-46f020a83e90d898748d50f2"
-  },
-  {
-    "title": "Stocks Drift Down Early with Inflation Still Warm",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-23",
-    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-    "teaser": "Stocks were flat to lower initially after PCE inflation data stayed stubbornly high in November. Personal spending rose last month, a positive sign.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7c04a009701c006aa28c8c4f"
   },
   {
     "title": "Today&#x27;s Options Market Update",
