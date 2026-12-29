@@ -1,5 +1,161 @@
 [
   {
+    "title": "[IBKS Daily] Morning Brief(261229)",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12557",
+    "teaser": "",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-4c0fef7e45fed1b3a23e8cef"
+  },
+  {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12559",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-6302ac2df658db5938e579f1"
+  },
+  {
+    "title": "Market Issue — 쿠바 공습의 목적",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345216",
+    "teaser": "쿠바 공습의 목적",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-a1b2c6c9735049d44a7da19f"
+  },
+  {
+    "title": "SOOP (067160):플랫폼이라 겪는 성장 둔화의 고착화 가능성",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "기업Note",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162646&jkGubun=6",
+    "teaser": "플랫폼 사업부의 부진 2025년을 기점으로 플랫폼 사업부의 성장이 멈추었으며 3Q26에는 플랫폼 매출액이 661억원까지 감소했고 전체 영업이익 또한 145억원까지 축소되었다. 플랫폼 사업부는 영업이익률이 매우 높았던 만큼 해당 사업부의 매출 감소가 이어진다면 영업이익률 또한 구조적으로 하락할 수밖에 없는 상황이다. 플랫폼 사업부의 부진은 작년부터 시작된 엑셀 방송의 이탈 때문으로 판...",
+    "author": "정호윤",
+    "ticker": "",
+    "topic": "기업Note",
+    "id": "gh-523b4036599e68877de30a7b"
+  },
+  {
+    "title": "건설:주택 및 도시농촌건설 및 재정정책 강화로 투자 안정화",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "국태해통증권 산업분석",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162653&jkGubun=6",
+    "teaser": "전국 주택·도시농촌건설 업무회의와 전국 재정 업무회의에서 2027년 대형 프로젝트 건설 과제와 재정지원 방향을 명확히 제시함에 따라 인프라 투자는 정책과 자금 측면에서 지원을 받을 전망이다. 미국의 반도체 수출통제 관련 입법이 진전을 보이면서 핵심 장비와 부품의 국산화 중요성이 더욱 부각되고 있다.",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "국태해통증권 산업분석",
+    "id": "gh-c7e40232c12a7975746259c3"
+  },
+  {
+    "title": "글로벌 마켓 브리핑(12월 29일) — 산타 앞길 막은 반도체·쿠바·오픈AI",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345201",
+    "teaser": "산타 앞길 막은 반도체·쿠바·오픈AI",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-0dc3578bc40068d75111f6bd"
+  },
+  {
+    "title": "글로벌 자산전략:주식시장에서 보는 중국 기술국산화",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "글로벌전략 Note",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162647&jkGubun=6",
+    "teaser": "주식시장에서 보는 중국의 기술국산화는 힘이 약해진 상황 트럼프 2기 들어 AI/로봇/우주 등 첨단 분야가 양국 패권 경쟁의 핵심으로 자리 잡은 가운데, 중국의 자체 기술 생태계 구축 시도가 지속되고 있다. 지금까지의 분위기는 중국이 빠른 속도로 미국의 기술 발전 속도를 따라왔고 이를 억제하기 위한 미국의 대중국 제재가 지속되는 것으로 보인다. 주요 산업 데이터는 중국이 ...",
+    "author": "정정영",
+    "ticker": "",
+    "topic": "글로벌전략 Note",
+    "id": "gh-824924721230274288712bbf"
+  },
+  {
+    "title": "농업:연말 및 연초 농산물 관련 투자 기회에 주목",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "국태해통증권 산업분석",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162652&jkGubun=6",
+    "teaser": "작물 재배: 국제 농산물 가격이 소폭 상승한 가운데 기후변화의 영향에 주목할 필요가 있다.백색 육계: 단기적으로는 종계 도태 속도에, 중기적으로는 원종계 도입 차질에 주목한다.반려동물: 반려동물 관련 제품의 혁신에 주목할 필요가 있다.",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "국태해통증권 산업분석",
+    "id": "gh-1e14b071ecc59dd1022b5a39"
+  },
+  {
+    "title": "디지털 자산Daily",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208781&cd006=&cd007=RE02&cd008=",
+    "teaser": "본 내용은 투자 판단의 참고 사항이며, 투자판",
+    "author": "",
+    "ticker": "",
+    "topic": "산업분석",
+    "id": "gh-26e36dd65e9089a5efee428f"
+  },
+  {
+    "title": "마켓 뷰(12월 29일) — 기관 수급 약화",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345210",
+    "teaser": "기관 수급 약화",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-52fb7f1fea04cabc6d99af4b"
+  },
+  {
+    "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.29)",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208779&cd006=&cd007=RB30&cd008=RB30B",
+    "teaser": "■ AI 한줄평- 미국의 쿠바 군사시설 타격과",
+    "author": "",
+    "ticker": "",
+    "topic": "투자전략",
+    "id": "gh-5b5a36fd036f9158bd009647"
+  },
+  {
+    "title": "포스코인터내셔널 (047050/매수) — 안다만 가스전: 상류 자산 지속성 확보",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-29",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345211",
+    "teaser": "안다만 가스전: 상류 자산 지속성 확보",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-f8682ef863a5a27ce580694c"
+  },
+  {
     "title": "[IBKS Daily] Morning Brief(261228)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -39,6 +195,58 @@
     "id": "gh-5792433a3a2302e08c80e36f"
   },
   {
+    "title": "Fixed Income Monthly — [1월] Mind the Gap: 기대와 현실",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345172",
+    "teaser": "[1월] Mind the Gap: 기대와 현실",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-785c1481889c49475f4d8cd2"
+  },
+  {
+    "title": "Today&#x27;s Options Market Update",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
+    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-1e0b6a3437461e7870defba6"
+  },
+  {
+    "title": "U.S. Strikes Cuba, Stocks Fall, Led by Tech",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+    "teaser": "Stocks fell to start the new week, hurt by the U.S. strike against Cuba. Tech shares led early losses, also hurt by AI export controls that will take effect.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7c04a009701c006aa28c8c4f"
+  },
+  {
+    "title": "Weekly Flow Monitor — 한국 현물·선물/옵션·ETF 매매 동향(12/18~12/24)",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345170",
+    "teaser": "한국 현물·선물/옵션·ETF 매매 동향(12/18~12/24)",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-9dc4f81993a53d4016fd94b2"
+  },
+  {
     "title": "Weekly Hot Stocks - 삼성SDI, 삼성전자, 삼성바이오로직스",
     "source": "유안타증권",
     "region": "한국",
@@ -65,6 +273,19 @@
     "id": "gh-7477f6409907132c799d646c"
   },
   {
+    "title": "마켓 뷰 (12월 28일) — 코스피와 코스닥 엇갈린 행보",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345181",
+    "teaser": "코스피와 코스닥 엇갈린 행보",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ef89b0b6f8fc040b158389dd"
+  },
+  {
     "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.28)",
     "source": "유안타증권",
     "region": "한국",
@@ -76,6 +297,58 @@
     "ticker": "",
     "topic": "투자전략",
     "id": "gh-0bd86c54df9438a5324dc1ed"
+  },
+  {
+    "title": "이슈&ETF — 한국 주식형 ETF 편출입 Weekly (12.14~12.18)",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345171",
+    "teaser": "한국 주식형 ETF 편출입 Weekly (12.14~12.18)",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-eb0c7e8ffe53a600bada088c"
+  },
+  {
+    "title": "포스코인터내셔널: 인도네시아 가스전, 미얀마 이후를 준비하다",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208772&cd006=&cd007=RE01&cd008=",
+    "teaser": "",
+    "author": "",
+    "ticker": "",
+    "topic": "기업분석",
+    "id": "gh-1e0bf9e24b2421c7c3d9c6b7"
+  },
+  {
+    "title": "한국 마켓 클로징(12월 28일) — 개인 투매와 외국인 패시브 순매수",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-28",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345195",
+    "teaser": "개인 투매와 외국인 패시브 순매수",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7efc8560238e9fbd51043289"
+  },
+  {
+    "title": "[Earnings Revision] 12월 5주차",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-24",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345165",
+    "teaser": "",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-25b3b93e2eb587f85f914bc1"
   },
   {
     "title": "[IBKS Daily] Morning Brief(261224)",
@@ -141,19 +414,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-429677cc86b078de231e9f9b"
-  },
-  {
-    "title": "Stocks Up in Shortened Session After Trade Truce",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-24",
-    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-    "teaser": "Major indexes continued to rise early in a shortened session that ends at 1 p.m. ET. The market got a boost from China and the U.S. extending a trade truce.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7c04a009701c006aa28c8c4f"
   },
   {
     "title": "V2X(VVX USA):2027년 군용기 MRO 대형 수주전 본격화",
@@ -364,6 +624,19 @@
     "id": "gh-c721ba627dc360aee41465c3"
   },
   {
+    "title": "Inflation Is Real and So Are Compensation Gains | Dimensional",
+    "source": "Dimensional",
+    "region": "퀀트",
+    "category": "리서치",
+    "publishedAt": "2026-12-23",
+    "url": "https://www.dimensional.com/us-en/insights/inflation-is-real-and-so-are-compensation-gains",
+    "teaser": "Despite rising prices, US worker compensation has outpaced inflation since 2000. Explore what’s driving gains in purchasing power.",
+    "author": "Dimensional",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-e963fbbf95d5cb243b041a2a"
+  },
+  {
     "title": "LG: 안정적인 주주환원 재원 확보",
     "source": "유안타증권",
     "region": "한국",
@@ -401,19 +674,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-46f020a83e90d898748d50f2"
-  },
-  {
-    "title": "Today&#x27;s Options Market Update",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-23",
-    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
-    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1e0b6a3437461e7870defba6"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 23일) — 미국증시 5거래일만에 하락..반도체지수 4.5%↓",
@@ -2951,6 +3211,19 @@
     "id": "gh-6763c79f008303dbb87766f6"
   },
   {
+    "title": "Enterprise AI: Spending Keeps Growing | Morgan Stanley",
+    "source": "Morgan Stanley",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-09",
+    "url": "https://www.morganstanley.com/insights/articles/enterprise-ai-adoption-increase-survey-2027",
+    "teaser": "Discover why enterprise AI adoption is holding firm despite market swings, as a new survey points to AI token spending accelerating in 2027.",
+    "author": "Morgan Stanley",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-37fd403a2dfcdec6fcd5887a"
+  },
+  {
     "title": "What is next for interest rates | Fidelity",
     "source": "Fidelity",
     "region": "미국",
@@ -3495,6 +3768,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-a7f764a0dd9d7ad808cea0cf"
+  },
+  {
+    "title": "Retail Sees Resilient Consumer in 2027 | Morgan Stanley",
+    "source": "Morgan Stanley",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-07",
+    "url": "https://www.morganstanley.com/insights/articles/consumer-retail-conference-2027-outlook",
+    "teaser": "Explore the 2027 retail outlook from Morgan Stanley's Global Consumer & Retail Conference, where resilient U.S. spending meets sticky inflation and AI.",
+    "author": "Morgan Stanley",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-98181da6aadfcc414da16a91"
   },
   {
     "title": "Weekly Flow Monitor — 한국 현물·선물/옵션·ETF 매매 동향(11/30~12/4)",
@@ -4366,6 +4652,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-36bfcedc579095b7bcc58a91"
+  },
+  {
+    "title": "Housing Stuck in Neutral | Morgan Stanley",
+    "source": "Morgan Stanley",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-02",
+    "url": "https://www.morganstanley.com/insights/articles/us-housing-market-stuck-neutral-first-half-2027",
+    "teaser": "Learn how Morgan Stanley Research expects U.S. housing affordability to deteriorate through the first half of 2027 and the effect on sales volumes and home prices.",
+    "author": "Morgan Stanley",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ea93fc772fbfd3a81f45607a"
   },
   {
     "title": "Is the AI stock boom over? | Fidelity",
@@ -5577,6 +5876,19 @@
     "id": "gh-b80251e9112941d1058b684c"
   },
   {
+    "title": "Higher Prices Shape Holiday Spending | Morgan Stanley",
+    "source": "Morgan Stanley",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-11-25",
+    "url": "https://www.morganstanley.com/insights/articles/us-consumer-holiday-spending-inflation-2026",
+    "teaser": "Discover how inflation is shaping US consumer holiday spending in 2026, and what rising prices could mean for retailers, online shopping, and travel.",
+    "author": "Morgan Stanley",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-a65301bdf2c191423b358afb"
+  },
+  {
     "title": "Maximizing the emerging markets investment opportunity | Robeco Global",
     "source": "Robeco",
     "region": "퀀트",
@@ -5902,6 +6214,19 @@
     "id": "gh-686ea6b5aa2afff105913838"
   },
   {
+    "title": "AI Growth and Disruption in Europe | Morgan Stanley",
+    "source": "Morgan Stanley",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-11-23",
+    "url": "https://www.morganstanley.com/insights/articles/european-tmt-conference-2026-ai-outlook",
+    "teaser": "See how executives at Morgan Stanley's European TMT Conference view AI demand, data sovereignty and Europe's push to build its own technology.",
+    "author": "Morgan Stanley",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-3a6c9c41bdaed2364e201879"
+  },
+  {
     "title": "AI Weekly:주간 AI 동향 업데이트: MRVL, ALAB, SITM, INTC",
     "source": "한국투자증권",
     "region": "한국",
@@ -5913,6 +6238,19 @@
     "ticker": "",
     "topic": "스티펠 산업분석",
     "id": "gh-11f95d07ead1d5a5f5afbbdc"
+  },
+  {
+    "title": "Asia’s Supercycle Goes Beyond AI | Morgan Stanley",
+    "source": "Morgan Stanley",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-11-23",
+    "url": "https://www.morganstanley.com/insights/articles/asia-capex-supercycle-beyond-ai-asia-pacific-summit",
+    "teaser": "Discover why Asia’s capex supercycle reaches far beyond AI, with industrial, energy and defense investment set to lift spending to $16 trillion by 2030.",
+    "author": "Morgan Stanley",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-4f739a2a8419360eabdcf649"
   },
   {
     "title": "Fed Watches Inflation Picture Turn Uglier",
