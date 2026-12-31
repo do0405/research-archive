@@ -1,5 +1,109 @@
 [
   {
+    "title": "[IBKS Daily] 인터넷/게임",
+    "source": "IBK투자증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://www.ibks.com/investment/research/enterpriseAnalysis_view.do?popup=null&seq=12565",
+    "teaser": "",
+    "author": "이승훈",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-cfaeb38366289e667351e891"
+  },
+  {
+    "title": "[유안타이슈테마] 사이버 보안 종합대책",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208800&cd006=&cd007=RE02&cd008=",
+    "teaser": "사이버 보안ㆍ개인정보보호 종합대책(26.12.",
+    "author": "",
+    "ticker": "",
+    "topic": "산업분석",
+    "id": "gh-97202921f9cb34e22865ea78"
+  },
+  {
+    "title": "NAV Dashboard Weekly — 소각은 이어지고 가치는 상승한다",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345272",
+    "teaser": "소각은 이어지고 가치는 상승한다",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-2e777a378fe8de8c4bd28048"
+  },
+  {
+    "title": "글로벌 마켓 브리핑(12월 31일) — AI 잡음에 매파 연준..미국증시 사흘째 하락",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345264",
+    "teaser": "AI 잡음에 매파 연준..미국증시 사흘째 하락",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-d187f0c8737d8b512e5bb44c"
+  },
+  {
+    "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.31)",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208802&cd006=&cd007=RB30&cd008=RB30B",
+    "teaser": "■ AI 한줄평- 연준 12월 의사록이 추가",
+    "author": "",
+    "ticker": "",
+    "topic": "투자전략",
+    "id": "gh-7ed5c54662064e7cf455091d"
+  },
+  {
+    "title": "유통:26년 11월 주요 유통업체 매출 동향",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "산업Note",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162717&jkGubun=6",
+    "teaser": "찬바람이 느껴졌던 11월 소비 환경 - 12월 30일 발표된 11월 주요 유통업체 매출은 전년동기대비 2.1% 증가. 오프라인 유통 채널의 매출은 4.7% 감소, 온라인 유통 채널의 매출은 6.7% 증가하여 온오프라인 채널 모두 아쉬운 매출 흐름을 보임 - 이는 부의 효과 감소 등에 따라서 아쉬운 경기 상황이 지속되는 와중에 홈플러스까지 영업을 중단했기 때문(11월 27일~)- 지...",
+    "author": "김명주",
+    "ticker": "",
+    "topic": "산업Note",
+    "id": "gh-9f27363201a42774a7a3acfe"
+  },
+  {
+    "title": "지주회사:SI의 가치가 상승한다면",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "산업Note",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162718&jkGubun=6",
+    "teaser": "지주에서 시작해, 다시 지주로 최근 기업들의 AI 전환과 클라우드 확산, 이에 수반되는 보안 투자 확대 등이 맞물리면서 SI(System Integration, 시스템통합) 기업의 성장 가능성에 대한 관심이 높아지고 있다. AI의 발전과 함께 사이버 공격의 자동화 및 지능화 속도가 빨라지고 있어 개인정보, 기업의 핵심 기술에 대한 탈취는 물론 국가 인프라에 대한 위협 가능성이 높아지...",
+    "author": "이나예",
+    "ticker": "",
+    "topic": "산업Note",
+    "id": "gh-58df14ffbb7ff2846c4bf09e"
+  },
+  {
+    "title": "커버리지 제외 : 중국 태양광 업체(2개 종목)",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345273",
+    "teaser": "",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-d4138ea4643b94cc6e9362c9"
+  },
+  {
     "title": "[IBKS Daily] Morning Brief(261230)",
     "source": "IBK투자증권",
     "region": "한국",
@@ -26,6 +130,32 @@
     "id": "gh-63569d5cd4b58ea16f6e4d37"
   },
   {
+    "title": "[리서치센터] 2027년도 1월 리서치 Top-Picks",
+    "source": "유안타증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-30",
+    "url": "https://account.myasset.com/myasset/research/rs_list/rs_view.cmd?SEQ=208796&cd006=&cd007=RE02&cd008=",
+    "teaser": "추천 섹터반도체 - 2027년을 피크아웃이 아",
+    "author": "",
+    "ticker": "",
+    "topic": "산업분석",
+    "id": "gh-129bf89c733c4916c36f841f"
+  },
+  {
+    "title": "2027년 1월 주요 경제지표 및 일정",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-30",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345257",
+    "teaser": "",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-4d61d7ee188cd1530ebd16f0"
+  },
+  {
     "title": "KX하이텍: [관심필요한소형주] 실적은 우상향 VS. 주가는 횡보",
     "source": "유안타증권",
     "region": "한국",
@@ -37,6 +167,32 @@
     "ticker": "",
     "topic": "기업분석",
     "id": "gh-c28b146b5cc3bdf82fc5f2e7"
+  },
+  {
+    "title": "Tech Leads Early After Slump, Awaiting Fed Minutes",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-30",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+    "teaser": "Tech shares, including AI, led the early move higher as participants awaited this afternoon&#x27;s Fed minutes. AI security fears remain a backdrop.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7c04a009701c006aa28c8c4f"
+  },
+  {
+    "title": "Today&#x27;s Options Market Update",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-30",
+    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
+    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-1e0b6a3437461e7870defba6"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 30일) — 고금리·강달러..미국증시 이틀째 하락",
@@ -143,6 +299,19 @@
     "id": "gh-f9c340ce0428493f41335ad2"
   },
   {
+    "title": "제약/바이오:[In-depth] 2027년 전망: 중소형 제약·바이오 주요 현안 및 모멘텀",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "스티펠 산업분석",
+    "publishedAt": "2026-12-30",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162701&jkGubun=6",
+    "teaser": "당사 제약/바이오 커버리지 기업을 대상으로 2027년 투자심리, 주요 모멘텀, 관련 배경 및 주가 영향을 살펴본다. 연초에는 리젠엑스바이오(RGNX)의 주요 임상 이벤트인 ATMOSPHERE 및 ASCENT 임상 3상(wAMD), 오쿨리스 홀딩(OCS)의 PREDICT-1 임상 3상(DED), 트레비 테라퓨틱스(TRVI)의 LAKE 임상 2상 중간 표본수 재산정(SSRE, RCC)이...",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "스티펠 산업분석",
+    "id": "gh-068ba2cad10d4f5ce02b90d3"
+  },
+  {
     "title": "제이에스링크: [다시봐] 영구자석 나야~나!",
     "source": "유안타증권",
     "region": "한국",
@@ -156,6 +325,19 @@
     "id": "gh-0026a45839aa05e25dab411d"
   },
   {
+    "title": "트랜스메딕스 그룹(TMDX USA):간·신장 이식 외과의 패널 토론",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "스티펠 기업분석",
+    "publishedAt": "2026-12-30",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162700&jkGubun=6",
+    "teaser": "최근 스티펠(Stifel)의 MedTech Madness Bus Tour에서 진행된 대학병원 복부 장기이식외과 과장의 패널 토론의 주요 내용은 다음과 같다 - 간 이식: TMDX의 NOP는 원거리 장기 조달에서 차별화된 경쟁력을 갖췄으나, 가격 및 경제성 문제(특히 뇌사 후 기증·DBD)가 점유율 확대의 걸림돌로 지적됐다. 한편 병원 내 자체 장기 기능 회복 센터 구축이 추...",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "스티펠 기업분석",
+    "id": "gh-c7daab01e70cff5a149f7061"
+  },
+  {
     "title": "플랜티넷: [관심필요한소형주] 모아진, 해외 확대, 정부과제",
     "source": "유안타증권",
     "region": "한국",
@@ -167,6 +349,19 @@
     "ticker": "",
     "topic": "기업분석",
     "id": "gh-49906d1d6ff1f5bcb329d3bb"
+  },
+  {
+    "title": "한국 마켓 클로징(12월 30일) — 코스피 올해 22.9% 상승",
+    "source": "미래에셋증권",
+    "region": "한국",
+    "category": "리서치",
+    "publishedAt": "2026-12-30",
+    "url": "https://securities.miraeasset.com/bbs/board/message/view.do?categoryId=1521&messageId=2345261",
+    "teaser": "코스피 올해 22.9% 상승",
+    "author": "",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-dd95f523337b999ebd41f411"
   },
   {
     "title": "휴메딕스 (200670):마케팅 전략은 긍정적이지만 마진 개선 필요",
@@ -232,32 +427,6 @@
     "ticker": "",
     "topic": "기업Note",
     "id": "gh-523b4036599e68877de30a7b"
-  },
-  {
-    "title": "Stocks Lower Again in Thin Trading with Cuba Eyed",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-29",
-    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-    "teaser": "Yesterday&#x27;s attack on Cuba continues to have market participants anxious, possibly explaining today&#x27;s early weakness. Fed minutes arrive tomorrow.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7c04a009701c006aa28c8c4f"
-  },
-  {
-    "title": "Today&#x27;s Options Market Update",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-29",
-    "url": "https://www.schwab.com/learn/story/todays-options-market-update",
-    "teaser": "Schwab&#x27;s daily stock options market update provides you with the latest activity, news, insights, and commentary from Schwab&#x27;s top trading experts.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-1e0b6a3437461e7870defba6"
   },
   {
     "title": "건설:주택 및 도시농촌건설 및 재정정책 강화로 투자 안정화",
