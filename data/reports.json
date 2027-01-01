@@ -26,6 +26,19 @@
     "id": "gh-97202921f9cb34e22865ea78"
   },
   {
+    "title": "Markets Limp Into New Year As Oil Rises, Tech Lags",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+    "teaser": "Major averages look set to cap off a winning year with a whimper. AI trade woes, geopolitical tensions, and rising Treasury yields continue to spook investors.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-7c04a009701c006aa28c8c4f"
+  },
+  {
     "title": "NAV Dashboard Weekly — 소각은 이어지고 가치는 상승한다",
     "source": "미래에셋증권",
     "region": "한국",
@@ -39,6 +52,45 @@
     "id": "gh-2e777a378fe8de8c4bd28048"
   },
   {
+    "title": "Weekly Trader&#x27;s Outlook",
+    "source": "Charles Schwab",
+    "region": "미국",
+    "category": "리서치",
+    "publishedAt": "2026-12-31",
+    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
+    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
+    "author": "Charles Schwab",
+    "ticker": "",
+    "topic": "",
+    "id": "gh-ef4c996c4bbe6026ab46be74"
+  },
+  {
+    "title": "건설:2026년 정비사업 결산: 뜨거운 정비사업, 차가운 시장",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "산업Note",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162723&jkGubun=6",
+    "teaser": "2026년 정비사업 수주 71조원으로 역대 최대를 기록했으나 2026년 10대 건설사 정비사업 수주액은 71조원으로 역대 최대를 기록했다. 직전 최대치였던 2025년 49조원 대비 46% 성장했다. 연초부터 떠들썩했던 압여목성(압구정, 여의도, 목동, 성수)의 조 단위 사업장이 잇달아 시공사를 선정한 영향이 컸다. 올해는 목송분광(목동, 송파, 분당, 광명)이 다음 재건축 수주전 지...",
+    "author": "황현정",
+    "ticker": "",
+    "topic": "산업Note",
+    "id": "gh-858e1dcc250b74949e0176c1"
+  },
+  {
+    "title": "글라우코스(GKOS USA):2026년 MedTech Madness (2): Epioxa, 시술 시간 단축에 건수는 두 배",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "스티펠 기업분석",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162721&jkGubun=6",
+    "teaser": "최근 당사가 주최한 ‘MedTech Madness 버스 투어’에서 미국 내 Epioxa 시술 건수가 가장 많은 안과 전문의 중 한 명을 초청해 패널 토론을 진행했다. 해당 토론에는 최근 Epioxa를 도입한 전문의도 참여했으며, 이 전문의가 언급한 Epioxa 관련 주요 내용도 본 보고서에 담았다. l 패널로 참석한 전문의의 주당 Epioxa 시술 건수는 시술 과정의 효율성 향상과 ...",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "스티펠 기업분석",
+    "id": "gh-b0c589fd4a99eefac5e4ac67"
+  },
+  {
     "title": "글로벌 마켓 브리핑(12월 31일) — AI 잡음에 매파 연준..미국증시 사흘째 하락",
     "source": "미래에셋증권",
     "region": "한국",
@@ -50,6 +102,19 @@
     "ticker": "",
     "topic": "",
     "id": "gh-d187f0c8737d8b512e5bb44c"
+  },
+  {
+    "title": "석유/천연가스:글로벌 LNG 공급 증가, 최종 수요는 여전히 부진",
+    "source": "한국투자증권",
+    "region": "한국",
+    "category": "국태해통증권 산업분석",
+    "publishedAt": "2026-12-31",
+    "url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=162722&jkGubun=6",
+    "teaser": "12월 전 세계 주요 지역의 천연가스 가격이 일제히 하락했다. 따뜻한 겨울 날씨에 따른 소비 부진과 중동 및 미국의 LNG 수출 증가가 가격 하락의 주요 원인이다. 2027년 1월에도 온화한 겨울 날씨가 가격 형성의 주요 변수로 작용하면서 글로벌 천연가스 가격은 약세를 이어갈 전망이다. 다만 단기적으로는 공급 측 변수가 유럽과 아시아 천연가스 가격의 하단을 일정 부분 지지할 것으로 ...",
+    "author": "리서치본부",
+    "ticker": "",
+    "topic": "국태해통증권 산업분석",
+    "id": "gh-caa5b0d2be15ee1bfaa9be8b"
   },
   {
     "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.31)",
@@ -167,19 +232,6 @@
     "ticker": "",
     "topic": "기업분석",
     "id": "gh-c28b146b5cc3bdf82fc5f2e7"
-  },
-  {
-    "title": "Tech Leads Early After Slump, Awaiting Fed Minutes",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-30",
-    "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-    "teaser": "Tech shares, including AI, led the early move higher as participants awaited this afternoon&#x27;s Fed minutes. AI security fears remain a backdrop.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-7c04a009701c006aa28c8c4f"
   },
   {
     "title": "Today&#x27;s Options Market Update",
@@ -1792,19 +1844,6 @@
     "ticker": "",
     "topic": "",
     "id": "gh-171bbc9ccd10fcde0e059802"
-  },
-  {
-    "title": "Weekly Trader&#x27;s Outlook",
-    "source": "Charles Schwab",
-    "region": "미국",
-    "category": "리서치",
-    "publishedAt": "2026-12-18",
-    "url": "https://www.schwab.com/learn/story/weekly-traders-outlook",
-    "teaser": "Read our weekly market review, complete with commentary on the previous week in the stock markets and our outlook for the upcoming week.",
-    "author": "Charles Schwab",
-    "ticker": "",
-    "topic": "",
-    "id": "gh-ef4c996c4bbe6026ab46be74"
   },
   {
     "title": "글로벌 마켓 브리핑(12월 18일) — 유가와 금리와 반도체주의 급등",
