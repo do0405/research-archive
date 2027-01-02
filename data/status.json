@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2027-01-01T06:57:52.373Z",
+  "lastCheckedAt": "2027-01-02T06:22:49.192Z",
   "total": 1280,
   "checks": [
     {
@@ -21,9 +21,8 @@
     },
     {
       "source": "한국투자증권",
-      "status": "ok",
-      "found": 4,
-      "added": 3
+      "status": "error",
+      "detail": "HTTP 403"
     },
     {
       "source": "IBK투자증권",
@@ -74,7 +73,7 @@
     {
       "source": "Man Group",
       "status": "ok",
-      "found": 24,
+      "found": 23,
       "added": 0
     },
     {
